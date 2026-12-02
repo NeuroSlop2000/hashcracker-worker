@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: webui/package-lock.json
+
+      - name: Установить зависимости
+        run: |
+          (cd shared && bun install --frozen-lockfile)
+          (cd client && bun install --frozen-lockfile)
+          (cd webui && npm ci)
+
+      # Тесты, которым нужен реальный hashcat/GPU, пропускаются сами.
+      - name: Smoke-тесты воркера
+        run: cd client && bun test
+
+      - name: Сборка и проверка веб-интерфейса
+        run: |
+          cd webui
+          npm run build
+          npm run check

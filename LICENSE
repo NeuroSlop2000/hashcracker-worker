@@ -1,0 +1,163 @@
+hashcracker worker — Proprietary Source-Available License
+(No Redistribution)
+
+Copyright (c) 2026 Arseniy Borisov. All rights reserved.
+
+SPDX-License-Identifier: LicenseRef-hashcracker-Proprietary-No-Redistribution
+
+Кратко по-русски (справочно; юридическую силу имеет английский текст ниже):
+код можно читать, собирать и запускать для себя; перепубликовывать,
+распространять, зеркалить исходники или бинарники, продавать и предлагать
+третьим лицам как сервис — нельзя. Это не open-source лицензия.
+
+================================================================================
+1. DEFINITIONS
+================================================================================
+
+1.1. "Licensor" means the copyright holder named above.
+
+1.2. "Software" means the source code, build scripts, documentation and any
+other files in this repository, together with any compiled binaries produced
+from them.
+
+1.3. "You" means the individual or legal entity exercising rights under this
+License.
+
+1.4. "Redistribute" means to publish, disclose, sublicense, sell, rent, lease,
+lend, mirror, fork publicly, upload to a package registry or container registry,
+bundle with other products, or otherwise make the Software or any derivative
+thereof available to any third party, in source or binary form, with or without
+modification.
+
+================================================================================
+2. LICENSE GRANT
+================================================================================
+
+Subject to full compliance with this License, the Licensor grants You a
+personal, non-exclusive, non-transferable, non-sublicensable, revocable and
+royalty-free right to:
+
+  (a) read, study and clone the Software;
+
+  (b) compile and run the Software, including as a worker node connected to the
+      hashcracker network or to any compatible orchestrator;
+
+  (c) modify the Software and use those modifications, in each case solely for
+      Your own internal, non-commercial or commercial use as an operator of a
+      worker node, and not for distribution of any kind.
+
+No other rights are granted, whether by implication, estoppel or otherwise.
+
+================================================================================
+3. RESTRICTIONS
+================================================================================
+
+You must NOT:
+
+  (a) Redistribute the Software or any derivative work, in whole or in part;
+
+  (b) make the Software available to third parties, including as a hosted or
+      managed service, SaaS, API, or as part of a product or appliance;
+
+  (c) remove, obscure or alter any copyright, license or attribution notices;
+
+  (d) use the Software to build a competing network, pool, orchestrator or
+      service, or to reverse engineer any closed component of the hashcracker
+      network for that purpose;
+
+  (e) sublicense, assign or transfer this License or any rights under it;
+
+  (f) use the name "hashcracker", its logos or other trademarks of the Licensor,
+      except for factual, descriptive references to this repository.
+
+================================================================================
+4. CONTRIBUTIONS
+================================================================================
+
+By submitting a pull request, patch or any other contribution to this
+repository, You grant the Licensor a perpetual, worldwide, irrevocable,
+royalty-free right to use, modify, distribute and relicense that contribution
+under this License or any other terms, and You confirm that You have the right
+to grant it.
+
+================================================================================
+5. THIRD-PARTY COMPONENTS
+================================================================================
+
+The Software interoperates with and, in release bundles, includes third-party
+software, in particular hashcat, which is distributed under its own license
+(MIT). This License does not alter the terms of any third-party license, and
+Your use of those components is governed by their respective licenses. Nothing
+in this License grants You rights to any third-party trademark.
+
+================================================================================
+6. NO WARRANTY
+================================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE LICENSOR DOES
+NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE, UNINTERRUPTED, OR THAT ANY
+PASSWORD WILL BE RECOVERED.
+
+================================================================================
+7. LIMITATION OF LIABILITY
+================================================================================
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR
+CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, PROFITS, OR BUSINESS
+INTERRUPTION) ARISING OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THIS LICENSE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. THE LICENSOR'S TOTAL
+LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE SOFTWARE, WHICH IS ZERO.
+
+================================================================================
+8. ACCEPTABLE USE
+================================================================================
+
+The Software is a password-recovery tool. You may use it only on hashes that You
+are legally entitled to test: Your own systems, systems You are engaged to audit
+under written authorization, or training environments. Use for unauthorized
+access to accounts, systems or data is prohibited and unlawful in most
+jurisdictions. You are solely responsible for compliance with applicable law.
+
+================================================================================
+9. TERMINATION
+================================================================================
+
+This License terminates automatically, without notice, if You breach any of its
+terms. On termination You must stop using the Software and destroy all copies in
+Your possession or control. Sections 3, 5, 6, 7, 8, 10 and 11 survive
+termination.
+
+The Licensor may also revoke the grant at any time; continued use after
+revocation is a breach.
+
+================================================================================
+10. GOVERNING LAW AND DISPUTES
+================================================================================
+
+This License is governed by the laws of the country in which the Licensor
+resides, excluding its conflict-of-law rules. Disputes shall be submitted to the
+competent courts of that country, unless mandatory consumer-protection law
+provides otherwise.
+
+================================================================================
+11. GENERAL
+================================================================================
+
+11.1. If any provision is held unenforceable, the remaining provisions stay in
+full force, and the unenforceable provision is limited to the minimum extent
+necessary.
+
+11.2. This License is the entire agreement between the parties regarding the
+Software and supersedes any prior statements about it.
+
+11.3. A failure to enforce any provision is not a waiver.
+
+11.4. Questions about licensing, commercial use or redistribution permissions:
+contact the copyright holder through the repository's issue tracker or by the
+e-mail address in the commit metadata.
+
+================================================================================
+END OF LICENSE

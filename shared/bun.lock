@@ -1,0 +1,14 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "dependencies": {
+        "logger-logs": "^2.0.0",
+      },
+    },
+  },
+  "packages": {
+    "logger-logs": ["logger-logs@2.0.0", "", {}, "sha512-c8LvC/rDCdS4GRp5dp9yJuv3Z4TwOlI9GPgi4h2omAfhZ4d4yZr3c9YJXXiNCr7mr3bx6j/umy+Bs1NYzW0F4Q=="],
+  }
+}

@@ -1,0 +1,29 @@
+/*
+ * webui/src/app.css
+ * Подключение Tailwind CSS v4 и Skeleton UI v5.
+ *
+ * ТЕМА — строго чёрно-белая. Тема Skeleton НЕ импортируется намеренно:
+ * базовый `@skeletonlabs/skeleton` (base/theme.css) задаёт МОНОХРОМНУЮ палитру
+ * по умолчанию — все primary/secondary/tertiary/success/warning/error/surface
+ * это чистые градации серого (chroma = 0). Это и есть чёрно-белая основа без
+ * единого цветного акцента.
+ *
+ * Статусные цвета (🟢 зелёный / 🟡 жёлтый / 🔴 красный) задаются НЕ темой, а
+ * стандартными утилитами Tailwind прямо в разметке (bg-green-500 и т.п.).
+ * Так статус — единственный источник цвета, а тема остаётся монохромной.
+ *
+ * Моноширинный шрифт включается классом `font-mono` на корневом <html>
+ * (index.html). Порядок импорта важен: сначала Tailwind, затем Skeleton
+ * (базовые стили + утилиты), затем headless-компоненты.
+ */
+@import 'tailwindcss';
+@import '@skeletonlabs/skeleton';
+@import '@skeletonlabs/skeleton-svelte';
+
+/*
+ * Skeleton v5 использует Tailwind-вариант `dark`. Классовая стратегия
+ * (вместо prefers-color-scheme) нужна, чтобы интерфейс всегда был тёмным и
+ * контрастным независимо от темы ОС — переключатель в <html class="dark">.
+ * Это директива конфигурации Tailwind, а не кастомный CSS для компонентов.
+ */
+@custom-variant dark (&:where(.dark, .dark *));

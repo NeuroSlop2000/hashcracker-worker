@@ -1,0 +1,3004 @@
+{
+    "benchmarks": {
+        "0": {
+            "Hash-Mode": 0,
+            "name": "MD5",
+            "speed_hs": 69272000000.0,
+            "relative_complexity_index": 6.287186582681944e-07
+        },
+        "10": {
+            "Hash-Mode": 10,
+            "name": "md5($pass.$salt)",
+            "speed_hs": 69078100000.0,
+            "relative_complexity_index": 6.304834512755035e-07
+        },
+        "11": {
+            "Hash-Mode": 11,
+            "name": "Joomla < 2.5.18",
+            "speed_hs": 67681100000.00001,
+            "relative_complexity_index": 6.434972081652685e-07
+        },
+        "12": {
+            "Hash-Mode": 12,
+            "name": "PostgreSQL",
+            "speed_hs": 67555500000.0,
+            "relative_complexity_index": 6.44693605932224e-07
+        },
+        "20": {
+            "Hash-Mode": 20,
+            "name": "md5($salt.$pass)",
+            "speed_hs": 36639300000.0,
+            "relative_complexity_index": 1.188685343212189e-06
+        },
+        "21": {
+            "Hash-Mode": 21,
+            "name": "osCommerce, xt:Commerce",
+            "speed_hs": 37185500000.0,
+            "relative_complexity_index": 1.1712253135107597e-06
+        },
+        "22": {
+            "Hash-Mode": 22,
+            "name": "Juniper NetScreen/SSG (ScreenOS)",
+            "speed_hs": 36710900000.0,
+            "relative_complexity_index": 1.1863669617349168e-06
+        },
+        "23": {
+            "Hash-Mode": 23,
+            "name": "Skype",
+            "speed_hs": 36532100000.0,
+            "relative_complexity_index": 1.1921734281783516e-06
+        },
+        "24": {
+            "Hash-Mode": 24,
+            "name": "SolarWinds Serv-U",
+            "speed_hs": 37030800000.0,
+            "relative_complexity_index": 1.1761182284896453e-06
+        },
+        "30": {
+            "Hash-Mode": 30,
+            "name": "md5(utf16le($pass).$salt)",
+            "speed_hs": 66395100000.00001,
+            "relative_complexity_index": 6.559610407327402e-07
+        },
+        "40": {
+            "Hash-Mode": 40,
+            "name": "md5($salt.utf16le($pass))",
+            "speed_hs": 36786200000.0,
+            "relative_complexity_index": 1.1839385121473369e-06
+        },
+        "50": {
+            "Hash-Mode": 50,
+            "name": "HMAC-MD5 (key = $pass)",
+            "speed_hs": 11262500000.0,
+            "relative_complexity_index": 3.867045406930465e-06
+        },
+        "60": {
+            "Hash-Mode": 60,
+            "name": "HMAC-MD5 (key = $salt)",
+            "speed_hs": 23155800000.0,
+            "relative_complexity_index": 1.8808505383339967e-06
+        },
+        "70": {
+            "Hash-Mode": 70,
+            "name": "md5(utf16le($pass))",
+            "speed_hs": 64629500000.0,
+            "relative_complexity_index": 6.738811053087887e-07
+        },
+        "100": {
+            "Hash-Mode": 100,
+            "name": "SHA1",
+            "speed_hs": 21587200000.0,
+            "relative_complexity_index": 2.017519590106839e-06
+        },
+        "101": {
+            "Hash-Mode": 101,
+            "name": "nsldap, SHA-1(Base64), Netscape LDAP SHA",
+            "speed_hs": 21544400000.0,
+            "relative_complexity_index": 2.0215275846881026e-06
+        },
+        "110": {
+            "Hash-Mode": 110,
+            "name": "sha1($pass.$salt)",
+            "speed_hs": 21655700000.0,
+            "relative_complexity_index": 2.0111378942058838e-06
+        },
+        "111": {
+            "Hash-Mode": 111,
+            "name": "nsldaps, SSHA-1(Base64), Netscape LDAP SSHA",
+            "speed_hs": 21503800000.0,
+            "relative_complexity_index": 2.0253443063809356e-06
+        },
+        "112": {
+            "Hash-Mode": 112,
+            "name": "Oracle S: Type (Oracle 11+)",
+            "speed_hs": 21628800000.0,
+            "relative_complexity_index": 2.0136391707147117e-06
+        },
+        "120": {
+            "Hash-Mode": 120,
+            "name": "sha1($salt.$pass)",
+            "speed_hs": 16327800000.0,
+            "relative_complexity_index": 2.6673892928351865e-06
+        },
+        "121": {
+            "Hash-Mode": 121,
+            "name": "SMF (Simple Machines Forum) > v1.",
+            "speed_hs": 16313400000.0,
+            "relative_complexity_index": 2.6697438238230143e-06
+        },
+        "122": {
+            "Hash-Mode": 122,
+            "name": "macOS v10.4, macOS v10.5, macOS v10.6",
+            "speed_hs": 16217900000.0,
+            "relative_complexity_index": 2.685464757801834e-06
+        },
+        "124": {
+            "Hash-Mode": 124,
+            "name": "Django (SHA-1)",
+            "speed_hs": 16189900000.0,
+            "relative_complexity_index": 2.6901091974350896e-06
+        },
+        "125": {
+            "Hash-Mode": 125,
+            "name": "ArubaOS",
+            "speed_hs": 16195200000.0,
+            "relative_complexity_index": 2.689228839134704e-06
+        },
+        "130": {
+            "Hash-Mode": 130,
+            "name": "sha1(utf16le($pass).$salt)",
+            "speed_hs": 21552400000.0,
+            "relative_complexity_index": 2.0207772171801915e-06
+        },
+        "131": {
+            "Hash-Mode": 131,
+            "name": "MSSQL (2000)",
+            "speed_hs": 21402100000.0,
+            "relative_complexity_index": 2.034968479520905e-06
+        },
+        "132": {
+            "Hash-Mode": 132,
+            "name": "MSSQL (2005)",
+            "speed_hs": 21532800000.0,
+            "relative_complexity_index": 2.0226166079448264e-06
+        },
+        "133": {
+            "Hash-Mode": 133,
+            "name": "PeopleSoft",
+            "speed_hs": 21439000000.0,
+            "relative_complexity_index": 2.031465968354604e-06
+        },
+        "140": {
+            "Hash-Mode": 140,
+            "name": "sha1($salt.utf16le($pass))",
+            "speed_hs": 16197400000.0,
+            "relative_complexity_index": 2.688863576595896e-06
+        },
+        "141": {
+            "Hash-Mode": 141,
+            "name": "Episerver 6.x < .NET 4",
+            "speed_hs": 16160400000.0,
+            "relative_complexity_index": 2.695019856906658e-06
+        },
+        "150": {
+            "Hash-Mode": 150,
+            "name": "HMAC-SHA1 (key = $pass)",
+            "speed_hs": 4989100000.0,
+            "relative_complexity_index": 8.729550198543698e-06
+        },
+        "160": {
+            "Hash-Mode": 160,
+            "name": "HMAC-SHA1 (key = $salt)",
+            "speed_hs": 9237000000.0,
+            "relative_complexity_index": 4.715015578169791e-06
+        },
+        "170": {
+            "Hash-Mode": 170,
+            "name": "sha1(utf16le($pass))",
+            "speed_hs": 21420100000.0,
+            "relative_complexity_index": 2.033258429958514e-06
+        },
+        "200": {
+            "Hash-Mode": 200,
+            "name": "MySQL323",
+            "speed_hs": 216300000000.0,
+            "relative_complexity_index": 2.01352745702979e-07
+        },
+        "300": {
+            "Hash-Mode": 300,
+            "name": "MySQL4.1/MySQL5",
+            "speed_hs": 9462400000.0,
+            "relative_complexity_index": 4.602701100730719e-06
+        },
+        "400": {
+            "Hash-Mode": 400,
+            "name": "phpass",
+            "speed_hs": 20936700.0,
+            "relative_complexity_index": 0.0020802036087613786
+        },
+        "500": {
+            "Hash-Mode": 500,
+            "name": "md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)",
+            "speed_hs": 30448100.0,
+            "relative_complexity_index": 0.0014303880667612878
+        },
+        "501": {
+            "Hash-Mode": 501,
+            "name": "Juniper IVE",
+            "speed_hs": 30376700.0,
+            "relative_complexity_index": 0.001433750173506482
+        },
+        "600": {
+            "Hash-Mode": 600,
+            "name": "BLAKE2b-512",
+            "speed_hs": 5490800000.0,
+            "relative_complexity_index": 7.931922287381504e-06
+        },
+        "610": {
+            "Hash-Mode": 610,
+            "name": "BLAKE2b-512($pass.$salt)",
+            "speed_hs": 5493600000.0,
+            "relative_complexity_index": 7.927879513534724e-06
+        },
+        "620": {
+            "Hash-Mode": 620,
+            "name": "BLAKE2b-512($salt.$pass)",
+            "speed_hs": 5088900000.0,
+            "relative_complexity_index": 8.558352275649818e-06
+        },
+        "900": {
+            "Hash-Mode": 900,
+            "name": "MD4",
+            "speed_hs": 124000000000.0,
+            "relative_complexity_index": 3.5123063625447065e-07
+        },
+        "1000": {
+            "Hash-Mode": 1000,
+            "name": "NTLM",
+            "speed_hs": 119900000000.0,
+            "relative_complexity_index": 3.632410249837728e-07
+        },
+        "1100": {
+            "Hash-Mode": 1100,
+            "name": "Domain Cached Credentials (DCC), MS Cache",
+            "speed_hs": 31169500000.0,
+            "relative_complexity_index": 1.3972825645440048e-06
+        },
+        "1300": {
+            "Hash-Mode": 1300,
+            "name": "SHA2-224",
+            "speed_hs": 9227600000.0,
+            "relative_complexity_index": 4.719818684766826e-06
+        },
+        "1310": {
+            "Hash-Mode": 1310,
+            "name": "sha224($pass.$salt)",
+            "speed_hs": 6973900000.0,
+            "relative_complexity_index": 6.245085088050354e-06
+        },
+        "1320": {
+            "Hash-Mode": 1320,
+            "name": "sha224($salt.$pass)",
+            "speed_hs": 7091100000.0,
+            "relative_complexity_index": 6.14186781959842e-06
+        },
+        "1400": {
+            "Hash-Mode": 1400,
+            "name": "SHA2-256",
+            "speed_hs": 9444000000.0,
+            "relative_complexity_index": 4.611668667466578e-06
+        },
+        "1410": {
+            "Hash-Mode": 1410,
+            "name": "sha256($pass.$salt)",
+            "speed_hs": 9434000000.0,
+            "relative_complexity_index": 4.616557016700695e-06
+        },
+        "1411": {
+            "Hash-Mode": 1411,
+            "name": "SSHA-256(Base64), LDAP {SSHA256}",
+            "speed_hs": 9418500000.0,
+            "relative_complexity_index": 4.624154472108548e-06
+        },
+        "1420": {
+            "Hash-Mode": 1420,
+            "name": "sha256($salt.$pass)",
+            "speed_hs": 8297799999.999999,
+            "relative_complexity_index": 5.248692291397041e-06
+        },
+        "1421": {
+            "Hash-Mode": 1421,
+            "name": "hMailServer",
+            "speed_hs": 8272000000.0,
+            "relative_complexity_index": 5.26506272915309e-06
+        },
+        "1430": {
+            "Hash-Mode": 1430,
+            "name": "sha256(utf16le($pass).$salt)",
+            "speed_hs": 9409600000.0,
+            "relative_complexity_index": 4.628528194137303e-06
+        },
+        "1440": {
+            "Hash-Mode": 1440,
+            "name": "sha256($salt.utf16le($pass))",
+            "speed_hs": 8266799999.999999,
+            "relative_complexity_index": 5.268374570033672e-06
+        },
+        "1441": {
+            "Hash-Mode": 1441,
+            "name": "Episerver 6.x >= .NET 4",
+            "speed_hs": 8261600000.0,
+            "relative_complexity_index": 5.271690579978982e-06
+        },
+        "1450": {
+            "Hash-Mode": 1450,
+            "name": "HMAC-SHA256 (key = $pass)",
+            "speed_hs": 2132199999.9999998,
+            "relative_complexity_index": 2.042613211497719e-05
+        },
+        "1460": {
+            "Hash-Mode": 1460,
+            "name": "HMAC-SHA256 (key = $salt)",
+            "speed_hs": 3993000000.0,
+            "relative_complexity_index": 1.09072373893199e-05
+        },
+        "1470": {
+            "Hash-Mode": 1470,
+            "name": "sha256(utf16le($pass))",
+            "speed_hs": 9440000000.0,
+            "relative_complexity_index": 4.6136227643595724e-06
+        },
+        "1500": {
+            "Hash-Mode": 1500,
+            "name": "descrypt, DES (Unix), Traditional DES",
+            "speed_hs": 2800000000.0,
+            "relative_complexity_index": 1.555449960555513e-05
+        },
+        "1600": {
+            "Hash-Mode": 1600,
+            "name": "Apache $apr1$ MD5, md5apr1, MD5 (APR)",
+            "speed_hs": 30430500.0,
+            "relative_complexity_index": 0.0014312153561576166
+        },
+        "1700": {
+            "Hash-Mode": 1700,
+            "name": "SHA2-512",
+            "speed_hs": 3116900000.0,
+            "relative_complexity_index": 1.3973049791637318e-05
+        },
+        "1710": {
+            "Hash-Mode": 1710,
+            "name": "sha512($pass.$salt)",
+            "speed_hs": 3081600000.0,
+            "relative_complexity_index": 1.4133112310343442e-05
+        },
+        "1711": {
+            "Hash-Mode": 1711,
+            "name": "SSHA-512(Base64), LDAP {SSHA512}",
+            "speed_hs": 3099000000.0,
+            "relative_complexity_index": 1.4053758920798437e-05
+        },
+        "1720": {
+            "Hash-Mode": 1720,
+            "name": "sha512($salt.$pass)",
+            "speed_hs": 2974200000.0,
+            "relative_complexity_index": 1.4643466779488387e-05
+        },
+        "1722": {
+            "Hash-Mode": 1722,
+            "name": "macOS v10.7",
+            "speed_hs": 2969100000.0,
+            "relative_complexity_index": 1.466861974859532e-05
+        },
+        "1730": {
+            "Hash-Mode": 1730,
+            "name": "sha512(utf16le($pass).$salt)",
+            "speed_hs": 3100000000.0,
+            "relative_complexity_index": 1.4049225450178825e-05
+        },
+        "1731": {
+            "Hash-Mode": 1731,
+            "name": "MSSQL (2012, 2014)",
+            "speed_hs": 3102800000.0,
+            "relative_complexity_index": 1.4036547278443459e-05
+        },
+        "1740": {
+            "Hash-Mode": 1740,
+            "name": "sha512($salt.utf16le($pass))",
+            "speed_hs": 2973100000.0,
+            "relative_complexity_index": 1.464888463070679e-05
+        },
+        "1750": {
+            "Hash-Mode": 1750,
+            "name": "HMAC-SHA512 (key = $pass)",
+            "speed_hs": 548500000.0,
+            "relative_complexity_index": 7.940309734832153e-05
+        },
+        "1760": {
+            "Hash-Mode": 1760,
+            "name": "HMAC-SHA512 (key = $salt)",
+            "speed_hs": 1468100000.0,
+            "relative_complexity_index": 2.966596205677703e-05
+        },
+        "1770": {
+            "Hash-Mode": 1770,
+            "name": "sha512(utf16le($pass))",
+            "speed_hs": 3123200000.0,
+            "relative_complexity_index": 1.3944863888176985e-05
+        },
+        "1800": {
+            "Hash-Mode": 1800,
+            "name": "sha512crypt $6$, SHA512 (Unix)",
+            "speed_hs": 506700.0,
+            "relative_complexity_index": 0.08595342193715089
+        },
+        "2100": {
+            "Hash-Mode": 2100,
+            "name": "Domain Cached Credentials 2 (DCC2), MS Cache 2",
+            "speed_hs": 878900.0,
+            "relative_complexity_index": 0.049553531568499676
+        },
+        "2400": {
+            "Hash-Mode": 2400,
+            "name": "Cisco-PIX MD5",
+            "speed_hs": 49212800000.0,
+            "relative_complexity_index": 8.849851846583482e-07
+        },
+        "2410": {
+            "Hash-Mode": 2410,
+            "name": "Cisco-ASA MD5",
+            "speed_hs": 49602400000.0,
+            "relative_complexity_index": 8.780341051149614e-07
+        },
+        "2600": {
+            "Hash-Mode": 2600,
+            "name": "md5(md5($pass))",
+            "speed_hs": 20654400000.0,
+            "relative_complexity_index": 2.108635394664302e-06
+        },
+        "2611": {
+            "Hash-Mode": 2611,
+            "name": "vBulletin < v3.8.5",
+            "speed_hs": 20643200000.0,
+            "relative_complexity_index": 2.109779438050029e-06
+        },
+        "2612": {
+            "Hash-Mode": 2612,
+            "name": "PHPS",
+            "speed_hs": 20630100000.0,
+            "relative_complexity_index": 2.111119136385881e-06
+        },
+        "2630": {
+            "Hash-Mode": 2630,
+            "name": "md5(md5($pass.$salt))",
+            "speed_hs": 20589400000.0,
+            "relative_complexity_index": 2.115292281249301e-06
+        },
+        "2711": {
+            "Hash-Mode": 2711,
+            "name": "vBulletin >= v3.8.5",
+            "speed_hs": 14438200000.0,
+            "relative_complexity_index": 3.0164839727635275e-06
+        },
+        "2811": {
+            "Hash-Mode": 2811,
+            "name": "MyBB 1.2+, IPB2+ (Invision Power Board)",
+            "speed_hs": 15005100000.0,
+            "relative_complexity_index": 2.9025197363266063e-06
+        },
+        "3000": {
+            "Hash-Mode": 3000,
+            "name": "LM",
+            "speed_hs": 64249800000.0,
+            "relative_complexity_index": 6.778635714905628e-07
+        },
+        "3100": {
+            "Hash-Mode": 3100,
+            "name": "Oracle H: Type (Oracle 7+)",
+            "speed_hs": 1682400000.0,
+            "relative_complexity_index": 2.588718431737658e-05
+        },
+        "3200": {
+            "Hash-Mode": 3200,
+            "name": "bcrypt $2*$, Blowfish (Unix)",
+            "speed_hs": 90805,
+            "relative_complexity_index": 0.4796277616381737
+        },
+        "3500": {
+            "Hash-Mode": 3500,
+            "name": "md5(md5(md5($pass)))",
+            "speed_hs": 13113000000.0,
+            "relative_complexity_index": 3.3213298936592968e-06
+        },
+        "3610": {
+            "Hash-Mode": 3610,
+            "name": "md5(md5(md5($pass)).$salt)",
+            "speed_hs": 13107000000.0,
+            "relative_complexity_index": 3.3228503010265016e-06
+        },
+        "3710": {
+            "Hash-Mode": 3710,
+            "name": "md5($salt.md5($pass))",
+            "speed_hs": 18442500000.0,
+            "relative_complexity_index": 2.361534439232987e-06
+        },
+        "3711": {
+            "Hash-Mode": 3711,
+            "name": "MediaWiki B type",
+            "speed_hs": 18460800000.0,
+            "relative_complexity_index": 2.359193474581511e-06
+        },
+        "3730": {
+            "Hash-Mode": 3730,
+            "name": "md5($salt1.strtoupper(md5($salt2.$pass)))",
+            "speed_hs": 12512200000.0,
+            "relative_complexity_index": 3.4808106404592602e-06
+        },
+        "3800": {
+            "Hash-Mode": 3800,
+            "name": "md5($salt.$pass.$salt)",
+            "speed_hs": 37197700000.0,
+            "relative_complexity_index": 1.1708411782329111e-06
+        },
+        "3910": {
+            "Hash-Mode": 3910,
+            "name": "md5(md5($pass).md5($salt))",
+            "speed_hs": 14416200000.0,
+            "relative_complexity_index": 3.0210873111884106e-06
+        },
+        "4010": {
+            "Hash-Mode": 4010,
+            "name": "md5($salt.md5($salt.$pass))",
+            "speed_hs": 16048800000.0,
+            "relative_complexity_index": 2.713760461564376e-06
+        },
+        "4110": {
+            "Hash-Mode": 4110,
+            "name": "md5($salt.md5($pass.$salt))",
+            "speed_hs": 18585200000.0,
+            "relative_complexity_index": 2.343402217654605e-06
+        },
+        "4300": {
+            "Hash-Mode": 4300,
+            "name": "md5(strtoupper(md5($pass)))",
+            "speed_hs": 20641300000.0,
+            "relative_complexity_index": 2.1099736400107724e-06
+        },
+        "4400": {
+            "Hash-Mode": 4400,
+            "name": "md5(sha1($pass))",
+            "speed_hs": 11620200000.0,
+            "relative_complexity_index": 3.748007684510969e-06
+        },
+        "4410": {
+            "Hash-Mode": 4410,
+            "name": "md5(sha1($pass).$salt)",
+            "speed_hs": 8615100000.0,
+            "relative_complexity_index": 5.0553793798742165e-06
+        },
+        "4420": {
+            "Hash-Mode": 4420,
+            "name": "md5(sha1($pass.$salt))",
+            "speed_hs": 10963400000.0,
+            "relative_complexity_index": 3.972544912668913e-06
+        },
+        "4430": {
+            "Hash-Mode": 4430,
+            "name": "md5(sha1($salt.$pass))",
+            "speed_hs": 10792600000.0,
+            "relative_complexity_index": 4.035413051123395e-06
+        },
+        "4500": {
+            "Hash-Mode": 4500,
+            "name": "sha1(sha1($pass))",
+            "speed_hs": 8376600000.0,
+            "relative_complexity_index": 5.199317013532264e-06
+        },
+        "4510": {
+            "Hash-Mode": 4510,
+            "name": "sha1(sha1($pass).$salt)",
+            "speed_hs": 7887000000.0,
+            "relative_complexity_index": 5.522074159446477e-06
+        },
+        "4520": {
+            "Hash-Mode": 4520,
+            "name": "sha1($salt.sha1($pass))",
+            "speed_hs": 5101500000.0,
+            "relative_complexity_index": 8.537214328247448e-06
+        },
+        "4521": {
+            "Hash-Mode": 4521,
+            "name": "Redmine",
+            "speed_hs": 5103300000.0,
+            "relative_complexity_index": 8.534203142193161e-06
+        },
+        "4522": {
+            "Hash-Mode": 4522,
+            "name": "PunBB",
+            "speed_hs": 7784900000.0,
+            "relative_complexity_index": 5.594496897269632e-06
+        },
+        "4700": {
+            "Hash-Mode": 4700,
+            "name": "sha1(md5($pass))",
+            "speed_hs": 11957500000.0,
+            "relative_complexity_index": 3.642282993565073e-06
+        },
+        "4710": {
+            "Hash-Mode": 4710,
+            "name": "sha1(md5($pass).$salt)",
+            "speed_hs": 11438400000.0,
+            "relative_complexity_index": 3.807577886378721e-06
+        },
+        "4711": {
+            "Hash-Mode": 4711,
+            "name": "Huawei sha1(md5($pass).$salt)",
+            "speed_hs": 11445900000.0,
+            "relative_complexity_index": 3.805082946343613e-06
+        },
+        "4800": {
+            "Hash-Mode": 4800,
+            "name": "iSCSI CHAP authentication, MD5(CHAP)",
+            "speed_hs": 48845400000.0,
+            "relative_complexity_index": 8.916417696559832e-07
+        },
+        "4900": {
+            "Hash-Mode": 4900,
+            "name": "sha1($salt.$pass.$salt)",
+            "speed_hs": 15869600000.0,
+            "relative_complexity_index": 2.7444043262309293e-06
+        },
+        "5000": {
+            "Hash-Mode": 5000,
+            "name": "sha1(sha1($salt.$pass.$salt))",
+            "speed_hs": 7758500000.0,
+            "relative_complexity_index": 5.613533401502141e-06
+        },
+        "5100": {
+            "Hash-Mode": 5100,
+            "name": "Half MD5",
+            "speed_hs": 43771200000.0,
+            "relative_complexity_index": 9.950058233622646e-07
+        },
+        "5200": {
+            "Hash-Mode": 5200,
+            "name": "Password Safe v3",
+            "speed_hs": 3707300.0,
+            "relative_complexity_index": 0.01174779459324963
+        },
+        "5300": {
+            "Hash-Mode": 5300,
+            "name": "IKE-PSK MD5",
+            "speed_hs": 2639800000.0,
+            "relative_complexity_index": 1.6498446433651928e-05
+        },
+        "5400": {
+            "Hash-Mode": 5400,
+            "name": "IKE-PSK SHA1",
+            "speed_hs": 1238300000.0,
+            "relative_complexity_index": 3.517128231894885e-05
+        },
+        "5500": {
+            "Hash-Mode": 5500,
+            "name": "NetNTLMv1 / NetNTLMv1+ESS",
+            "speed_hs": 65778500000.0,
+            "relative_complexity_index": 6.62109943150944e-07
+        },
+        "5600": {
+            "Hash-Mode": 5600,
+            "name": "NetNTLMv2",
+            "speed_hs": 4935700000.0,
+            "relative_complexity_index": 8.823996372460717e-06
+        },
+        "5700": {
+            "Hash-Mode": 5700,
+            "name": "Cisco-IOS type 4 (SHA256)",
+            "speed_hs": 9276100000.0,
+            "relative_complexity_index": 4.6951411579817335e-06
+        },
+        "5720": {
+            "Hash-Mode": 5720,
+            "name": "Cisco-ISE Hashed Password (SHA256)",
+            "speed_hs": 60107400.0,
+            "relative_complexity_index": 0.000724579650684514
+        },
+        "5800": {
+            "Hash-Mode": 5800,
+            "name": "Samsung Android Password/PIN",
+            "speed_hs": 14921600.0,
+            "relative_complexity_index": 0.00291876198903297
+        },
+        "6000": {
+            "Hash-Mode": 6000,
+            "name": "RIPEMD-160",
+            "speed_hs": 14659000000.0,
+            "relative_complexity_index": 2.971048427283877e-06
+        },
+        "6050": {
+            "Hash-Mode": 6050,
+            "name": "HMAC-RIPEMD160 (key = $pass)",
+            "speed_hs": 3063500000.0,
+            "relative_complexity_index": 1.4216614622345148e-05
+        },
+        "6060": {
+            "Hash-Mode": 6060,
+            "name": "HMAC-RIPEMD160 (key = $salt)",
+            "speed_hs": 6201100000.0,
+            "relative_complexity_index": 7.023366643910653e-06
+        },
+        "6100": {
+            "Hash-Mode": 6100,
+            "name": "Whirlpool",
+            "speed_hs": 1575400000.0,
+            "relative_complexity_index": 2.7645422683479977e-05
+        },
+        "6211": {
+            "Hash-Mode": 6211,
+            "name": "TrueCrypt RIPEMD160 + XTS 512 bit (legacy)",
+            "speed_hs": 821600.0,
+            "relative_complexity_index": 0.053009492326624094
+        },
+        "6212": {
+            "Hash-Mode": 6212,
+            "name": "TrueCrypt RIPEMD160 + XTS 1024 bit (legacy)",
+            "speed_hs": 445400.0,
+            "relative_complexity_index": 0.09778311382028369
+        },
+        "6213": {
+            "Hash-Mode": 6213,
+            "name": "TrueCrypt RIPEMD160 + XTS 1536 bit (legacy)",
+            "speed_hs": 283300.0,
+            "relative_complexity_index": 0.1537331411773892
+        },
+        "6221": {
+            "Hash-Mode": 6221,
+            "name": "TrueCrypt SHA512 + XTS 512 bit (legacy)",
+            "speed_hs": 1253200.0,
+            "relative_complexity_index": 0.03475311115189464
+        },
+        "6222": {
+            "Hash-Mode": 6222,
+            "name": "TrueCrypt SHA512 + XTS 1024 bit (legacy)",
+            "speed_hs": 589700.0,
+            "relative_complexity_index": 0.07385551788291396
+        },
+        "6223": {
+            "Hash-Mode": 6223,
+            "name": "TrueCrypt SHA512 + XTS 1536 bit (legacy)",
+            "speed_hs": 388300.0,
+            "relative_complexity_index": 0.11216224284201484
+        },
+        "6231": {
+            "Hash-Mode": 6231,
+            "name": "TrueCrypt Whirlpool + XTS 512 bit (legacy)",
+            "speed_hs": 166900.0,
+            "relative_complexity_index": 0.26095026300511903
+        },
+        "6232": {
+            "Hash-Mode": 6232,
+            "name": "TrueCrypt Whirlpool + XTS 1024 bit (legacy)",
+            "speed_hs": 82477,
+            "relative_complexity_index": 0.5280575056749683
+        },
+        "6233": {
+            "Hash-Mode": 6233,
+            "name": "TrueCrypt Whirlpool + XTS 1536 bit (legacy)",
+            "speed_hs": 54773,
+            "relative_complexity_index": 0.7951472239160602
+        },
+        "6241": {
+            "Hash-Mode": 6241,
+            "name": "TrueCrypt RIPEMD160 + XTS 512 bit + boot-mode (legacy)",
+            "speed_hs": 1531500.0,
+            "relative_complexity_index": 0.028437870646787045
+        },
+        "6242": {
+            "Hash-Mode": 6242,
+            "name": "TrueCrypt RIPEMD160 + XTS 1024 bit + boot-mode (legacy)",
+            "speed_hs": 792600.0,
+            "relative_complexity_index": 0.05494902712030578
+        },
+        "6243": {
+            "Hash-Mode": 6243,
+            "name": "TrueCrypt RIPEMD160 + XTS 1536 bit + boot-mode (legacy)",
+            "speed_hs": 533700.0,
+            "relative_complexity_index": 0.0816050194782731
+        },
+        "6300": {
+            "Hash-Mode": 6300,
+            "name": "AIX {smd5}",
+            "speed_hs": 30658600.0,
+            "relative_complexity_index": 0.0014205671131608864
+        },
+        "6400": {
+            "Hash-Mode": 6400,
+            "name": "AIX {ssha256}",
+            "speed_hs": 50566200.0,
+            "relative_complexity_index": 0.0008612986322000537
+        },
+        "6500": {
+            "Hash-Mode": 6500,
+            "name": "AIX {ssha512}",
+            "speed_hs": 20196800.0,
+            "relative_complexity_index": 0.002156410861896655
+        },
+        "6600": {
+            "Hash-Mode": 6600,
+            "name": "1Password, agilekeychain",
+            "speed_hs": 8882600.0,
+            "relative_complexity_index": 0.00490313634471375
+        },
+        "6700": {
+            "Hash-Mode": 6700,
+            "name": "AIX {ssha1}",
+            "speed_hs": 109300000.0,
+            "relative_complexity_index": 0.0003984684253939099
+        },
+        "6800": {
+            "Hash-Mode": 6800,
+            "name": "LastPass + LastPass sniffed",
+            "speed_hs": 38382,
+            "relative_complexity_index": 1.13471416016764
+        },
+        "6900": {
+            "Hash-Mode": 6900,
+            "name": "GOST R 34.11-94",
+            "speed_hs": 1034800000.0,
+            "relative_complexity_index": 4.208793863118898e-05
+        },
+        "7000": {
+            "Hash-Mode": 7000,
+            "name": "FortiGate (FortiOS)",
+            "speed_hs": 18455300000.0,
+            "relative_complexity_index": 2.3598965552201464e-06
+        },
+        "7100": {
+            "Hash-Mode": 7100,
+            "name": "macOS v10.8+ (PBKDF2-SHA512)",
+            "speed_hs": 1385300.0,
+            "relative_complexity_index": 0.03143910986468949
+        },
+        "7200": {
+            "Hash-Mode": 7200,
+            "name": "GRUB 2",
+            "speed_hs": 1385500.0,
+            "relative_complexity_index": 0.03143457155940409
+        },
+        "7300": {
+            "Hash-Mode": 7300,
+            "name": "IPMI2 RAKP HMAC-SHA1",
+            "speed_hs": 3142400000.0,
+            "relative_complexity_index": 1.3859661053829671e-05
+        },
+        "7350": {
+            "Hash-Mode": 7350,
+            "name": "IPMI2 RAKP HMAC-MD5",
+            "speed_hs": 9050800000.0,
+            "relative_complexity_index": 4.81201649528819e-06
+        },
+        "7400": {
+            "Hash-Mode": 7400,
+            "name": "sha256crypt $5$, SHA256 (Unix)",
+            "speed_hs": 899800.0,
+            "relative_complexity_index": 0.04840253266898685
+        },
+        "7401": {
+            "Hash-Mode": 7401,
+            "name": "MySQL $A$ (sha256crypt)",
+            "speed_hs": 844500.0,
+            "relative_complexity_index": 0.05157205316229054
+        },
+        "7500": {
+            "Hash-Mode": 7500,
+            "name": "Kerberos 5, etype 23, AS-REQ Pre-Auth",
+            "speed_hs": 1438100000.0,
+            "relative_complexity_index": 3.0284819480950112e-05
+        },
+        "7700": {
+            "Hash-Mode": 7700,
+            "name": "SAP CODVN B (BCODE)",
+            "speed_hs": 3591500000.0,
+            "relative_complexity_index": 1.2126576331770672e-05
+        },
+        "7701": {
+            "Hash-Mode": 7701,
+            "name": "SAP CODVN B (BCODE) from RFC_READ_TABL",
+            "speed_hs": 3589000000.0,
+            "relative_complexity_index": 1.2135023375746547e-05
+        },
+        "7800": {
+            "Hash-Mode": 7800,
+            "name": "SAP CODVN F/G (PASSCODE)",
+            "speed_hs": 3499600000.0,
+            "relative_complexity_index": 1.244502197266955e-05
+        },
+        "7801": {
+            "Hash-Mode": 7801,
+            "name": "SAP CODVN F/G (PASSCODE) from RFC_READ_TABL",
+            "speed_hs": 3550600000.0,
+            "relative_complexity_index": 1.2266264545585075e-05
+        },
+        "7900": {
+            "Hash-Mode": 7900,
+            "name": "Drupal7",
+            "speed_hs": 174500.0,
+            "relative_complexity_index": 0.24958509395733158
+        },
+        "8000": {
+            "Hash-Mode": 8000,
+            "name": "Sybase ASE",
+            "speed_hs": 1194800000.0,
+            "relative_complexity_index": 3.645179017036689e-05
+        },
+        "8100": {
+            "Hash-Mode": 8100,
+            "name": "Citrix NetScaler (SHA1)",
+            "speed_hs": 17887400000.0,
+            "relative_complexity_index": 2.4348199791783247e-06
+        },
+        "8200": {
+            "Hash-Mode": 8200,
+            "name": "1Password, cloudkeychain",
+            "speed_hs": 35574,
+            "relative_complexity_index": 1.2242817477808052
+        },
+        "8300": {
+            "Hash-Mode": 8300,
+            "name": "DNSSEC (NSEC3)",
+            "speed_hs": 7939400000.0,
+            "relative_complexity_index": 5.485628497815246e-06
+        },
+        "8400": {
+            "Hash-Mode": 8400,
+            "name": "WBB3 (Woltlab Burning Board)",
+            "speed_hs": 3528900000.0,
+            "relative_complexity_index": 1.2341692565829112e-05
+        },
+        "8500": {
+            "Hash-Mode": 8500,
+            "name": "RACF",
+            "speed_hs": 9089900000.0,
+            "relative_complexity_index": 4.7913177147773195e-06
+        },
+        "8501": {
+            "Hash-Mode": 8501,
+            "name": "AS/400 DES",
+            "speed_hs": 9083500000.0,
+            "relative_complexity_index": 4.794693553757291e-06
+        },
+        "8600": {
+            "Hash-Mode": 8600,
+            "name": "Lotus Notes/Domino 5",
+            "speed_hs": 886500000.0,
+            "relative_complexity_index": 4.912870715798574e-05
+        },
+        "8700": {
+            "Hash-Mode": 8700,
+            "name": "Lotus Notes/Domino 6",
+            "speed_hs": 292800000.0,
+            "relative_complexity_index": 0.00014874521480722118
+        },
+        "8800": {
+            "Hash-Mode": 8800,
+            "name": "Android FDE <= 4.3",
+            "speed_hs": 2214100.0,
+            "relative_complexity_index": 0.01967056541960813
+        },
+        "9000": {
+            "Hash-Mode": 9000,
+            "name": "Password Safe v2",
+            "speed_hs": 2022000.0,
+            "relative_complexity_index": 0.02153936641718811
+        },
+        "9100": {
+            "Hash-Mode": 9100,
+            "name": "Lotus Notes/Domino 8",
+            "speed_hs": 1790100.0,
+            "relative_complexity_index": 0.024329701634296607
+        },
+        "9200": {
+            "Hash-Mode": 9200,
+            "name": "Cisco-IOS $8$ (PBKDF2-SHA256)",
+            "speed_hs": 191000.0,
+            "relative_complexity_index": 0.2280240779871956
+        },
+        "9400": {
+            "Hash-Mode": 9400,
+            "name": "MS Office 2007",
+            "speed_hs": 363100.0,
+            "relative_complexity_index": 0.11994656815079692
+        },
+        "9500": {
+            "Hash-Mode": 9500,
+            "name": "MS Office 2010",
+            "speed_hs": 181700.0,
+            "relative_complexity_index": 0.23969509573777853
+        },
+        "9600": {
+            "Hash-Mode": 9600,
+            "name": "MS Office 2013",
+            "speed_hs": 28516,
+            "relative_complexity_index": 1.5273039309704854
+        },
+        "9700": {
+            "Hash-Mode": 9700,
+            "name": "MS Office <= 2003 $0/$1, MD5 + RC4",
+            "speed_hs": 1129500000.0,
+            "relative_complexity_index": 3.855918450248284e-05
+        },
+        "9710": {
+            "Hash-Mode": 9710,
+            "name": "MS Office <= 2003 $0/$1, MD5 + RC4, collider #1",
+            "speed_hs": 1618800000.0,
+            "relative_complexity_index": 2.6904249379512207e-05
+        },
+        "9720": {
+            "Hash-Mode": 9720,
+            "name": "MS Office <= 2003 $0/$1, MD5 + RC4, collider #2",
+            "speed_hs": 5791700000.0,
+            "relative_complexity_index": 7.519829911002703e-06
+        },
+        "9800": {
+            "Hash-Mode": 9800,
+            "name": "MS Office <= 2003 $3/$4, SHA1 + RC4",
+            "speed_hs": 1431800000.0,
+            "relative_complexity_index": 3.041807437879198e-05
+        },
+        "9810": {
+            "Hash-Mode": 9810,
+            "name": "MS Office <= 2003 $3, SHA1 + RC4, collider #1",
+            "speed_hs": 1590700000.0,
+            "relative_complexity_index": 2.737951775668219e-05
+        },
+        "9820": {
+            "Hash-Mode": 9820,
+            "name": "MS Office <= 2003 $3, SHA1 + RC4, collider #2",
+            "speed_hs": 8990000000.0,
+            "relative_complexity_index": 4.844560500061664e-06
+        },
+        "9900": {
+            "Hash-Mode": 9900,
+            "name": "Radmin2",
+            "speed_hs": 24372000000.0,
+            "relative_complexity_index": 1.7869932256505153e-06
+        },
+        "10000": {
+            "Hash-Mode": 10000,
+            "name": "Django (PBKDF2-SHA256)",
+            "speed_hs": 382400.0,
+            "relative_complexity_index": 0.11389277953858358
+        },
+        "10100": {
+            "Hash-Mode": 10100,
+            "name": "SipHash",
+            "speed_hs": 75607100000.0,
+            "relative_complexity_index": 5.760384791316471e-07
+        },
+        "10200": {
+            "Hash-Mode": 10200,
+            "name": "CRAM-MD5",
+            "speed_hs": 11245200000.0,
+            "relative_complexity_index": 3.872994601746021e-06
+        },
+        "10300": {
+            "Hash-Mode": 10300,
+            "name": "SAP CODVN H (PWDSALTEDHASH) iSSHA-1",
+            "speed_hs": 14333900.0,
+            "relative_complexity_index": 0.0030384332872110424
+        },
+        "10400": {
+            "Hash-Mode": 10400,
+            "name": "PDF 1.1 - 1.3 (Acrobat 2 - 4)",
+            "speed_hs": 1644800000.0,
+            "relative_complexity_index": 2.6478963336304935e-05
+        },
+        "10410": {
+            "Hash-Mode": 10410,
+            "name": "PDF 1.1 - 1.3 (Acrobat 2 - 4), collider #1",
+            "speed_hs": 1704600000.0,
+            "relative_complexity_index": 2.5550040417431864e-05
+        },
+        "10420": {
+            "Hash-Mode": 10420,
+            "name": "PDF 1.1 - 1.3 (Acrobat 2 - 4), collider #2",
+            "speed_hs": 23571300000.0,
+            "relative_complexity_index": 1.8476960920931113e-06
+        },
+        "10500": {
+            "Hash-Mode": 10500,
+            "name": "PDF 1.4 - 1.6 (Acrobat 5 - 8)",
+            "speed_hs": 70866300.0,
+            "relative_complexity_index": 0.0006145741896437991
+        },
+        "10510": {
+            "Hash-Mode": 10510,
+            "name": "PDF 1.3 - 1.6 (Acrobat 4 - 8) w/ RC4-40",
+            "speed_hs": 68990800.0,
+            "relative_complexity_index": 0.0006312812562769871
+        },
+        "10600": {
+            "Hash-Mode": 10600,
+            "name": "PDF 1.7 Level 3 (Acrobat 9)",
+            "speed_hs": 9271200000.0,
+            "relative_complexity_index": 4.697622626580633e-06
+        },
+        "10800": {
+            "Hash-Mode": 10800,
+            "name": "SHA2-384",
+            "speed_hs": 3073100000.0,
+            "relative_complexity_index": 1.4172203604033177e-05
+        },
+        "10810": {
+            "Hash-Mode": 10810,
+            "name": "sha384($pass.$salt)",
+            "speed_hs": 3080700000.0,
+            "relative_complexity_index": 1.4137241177509774e-05
+        },
+        "10820": {
+            "Hash-Mode": 10820,
+            "name": "sha384($salt.$pass)",
+            "speed_hs": 2939500000.0,
+            "relative_complexity_index": 1.4816328931979709e-05
+        },
+        "10830": {
+            "Hash-Mode": 10830,
+            "name": "sha384(utf16le($pass).$salt)",
+            "speed_hs": 3065700000.0,
+            "relative_complexity_index": 1.4206412530761119e-05
+        },
+        "10840": {
+            "Hash-Mode": 10840,
+            "name": "sha384($salt.utf16le($pass))",
+            "speed_hs": 2939500000.0,
+            "relative_complexity_index": 1.4816328931979709e-05
+        },
+        "10870": {
+            "Hash-Mode": 10870,
+            "name": "sha384(utf16le($pass))",
+            "speed_hs": 3070500000.0,
+            "relative_complexity_index": 1.4184204167254312e-05
+        },
+        "10900": {
+            "Hash-Mode": 10900,
+            "name": "PBKDF2-HMAC-SHA256",
+            "speed_hs": 3784300.0,
+            "relative_complexity_index": 0.01150875958448177
+        },
+        "10901": {
+            "Hash-Mode": 10901,
+            "name": "RedHat 389-DS LDAP (PBKDF2-HMAC-SHA256)",
+            "speed_hs": 466400.0,
+            "relative_complexity_index": 0.09338035783780951
+        },
+        "11000": {
+            "Hash-Mode": 11000,
+            "name": "PrestaShop",
+            "speed_hs": 24621100000.0,
+            "relative_complexity_index": 1.768913610502957e-06
+        },
+        "11100": {
+            "Hash-Mode": 11100,
+            "name": "PostgreSQL CRAM (MD5)",
+            "speed_hs": 20637200000.0,
+            "relative_complexity_index": 2.1103928292381893e-06
+        },
+        "11200": {
+            "Hash-Mode": 11200,
+            "name": "MySQL CRAM (SHA1)",
+            "speed_hs": 5623700000.0,
+            "relative_complexity_index": 7.74447408210864e-06
+        },
+        "11300": {
+            "Hash-Mode": 11300,
+            "name": "Bitcoin/Litecoin wallet.dat",
+            "speed_hs": 14252,
+            "relative_complexity_index": 3.0558938321326385
+        },
+        "11400": {
+            "Hash-Mode": 11400,
+            "name": "SIP digest authentication (MD5)",
+            "speed_hs": 9822300000.0,
+            "relative_complexity_index": 4.434053011571053e-06
+        },
+        "11500": {
+            "Hash-Mode": 11500,
+            "name": "CRC32",
+            "speed_hs": 17846400000.0,
+            "relative_complexity_index": 2.4404136910275664e-06
+        },
+        "11600": {
+            "Hash-Mode": 11600,
+            "name": "7-Zip",
+            "speed_hs": 1175900.0,
+            "relative_complexity_index": 0.037037672332302374
+        },
+        "11700": {
+            "Hash-Mode": 11700,
+            "name": "GOST R 34.11-2012 (Streebog) 256-bit, big-endia",
+            "speed_hs": 207300000.0,
+            "relative_complexity_index": 0.000210094543635091
+        },
+        "11750": {
+            "Hash-Mode": 11750,
+            "name": "HMAC-Streebog-256 (key = $pass), big-endian",
+            "speed_hs": 74165600.0,
+            "relative_complexity_index": 0.000587234498144077
+        },
+        "11760": {
+            "Hash-Mode": 11760,
+            "name": "HMAC-Streebog-256 (key = $salt), big-endian",
+            "speed_hs": 102600000.0,
+            "relative_complexity_index": 0.00042448926798785923
+        },
+        "11800": {
+            "Hash-Mode": 11800,
+            "name": "GOST R 34.11-2012 (Streebog) 512-bit, big-endia",
+            "speed_hs": 207300000.0,
+            "relative_complexity_index": 0.000210094543635091
+        },
+        "11850": {
+            "Hash-Mode": 11850,
+            "name": "HMAC-Streebog-512 (key = $pass), big-endian",
+            "speed_hs": 64324400.0,
+            "relative_complexity_index": 0.000677077421562492
+        },
+        "11860": {
+            "Hash-Mode": 11860,
+            "name": "HMAC-Streebog-512 (key = $salt), big-endian",
+            "speed_hs": 85618200.0,
+            "relative_complexity_index": 0.0005086838884203867
+        },
+        "11900": {
+            "Hash-Mode": 11900,
+            "name": "PBKDF2-HMAC-MD5",
+            "speed_hs": 21754100.0,
+            "relative_complexity_index": 0.0020020409438015986
+        },
+        "12000": {
+            "Hash-Mode": 12000,
+            "name": "PBKDF2-HMAC-SHA1",
+            "speed_hs": 8842600.0,
+            "relative_complexity_index": 0.004925315958604297
+        },
+        "12001": {
+            "Hash-Mode": 12001,
+            "name": "Atlassian (PBKDF2-HMAC-SHA1)",
+            "speed_hs": 902100.0,
+            "relative_complexity_index": 0.048279125258346475
+        },
+        "12100": {
+            "Hash-Mode": 12100,
+            "name": "PBKDF2-HMAC-SHA512",
+            "speed_hs": 1416300.0,
+            "relative_complexity_index": 0.030750970059700882
+        },
+        "12150": {
+            "Hash-Mode": 12150,
+            "name": "Apache Shiro 1 SHA-512",
+            "speed_hs": 2780900.0,
+            "relative_complexity_index": 0.015661332264933787
+        },
+        "12200": {
+            "Hash-Mode": 12200,
+            "name": "eCryptfs",
+            "speed_hs": 43650,
+            "relative_complexity_index": 0.9977685886724939
+        },
+        "12300": {
+            "Hash-Mode": 12300,
+            "name": "Oracle T: Type (Oracle 12+)",
+            "speed_hs": 347400.0,
+            "relative_complexity_index": 0.12536729676325375
+        },
+        "12400": {
+            "Hash-Mode": 12400,
+            "name": "BSDi Crypt, Extended DES",
+            "speed_hs": 8281000.0,
+            "relative_complexity_index": 0.005259340525969613
+        },
+        "12500": {
+            "Hash-Mode": 12500,
+            "name": "RAR3-hp",
+            "speed_hs": 157800.0,
+            "relative_complexity_index": 0.27599872557385524
+        },
+        "12600": {
+            "Hash-Mode": 12600,
+            "name": "ColdFusion 10+",
+            "speed_hs": 5168300000.0,
+            "relative_complexity_index": 8.426871291440969e-06
+        },
+        "12700": {
+            "Hash-Mode": 12700,
+            "name": "Blockchain, My Wallet",
+            "speed_hs": 176400000.0,
+            "relative_complexity_index": 0.0002468968191357957
+        },
+        "12800": {
+            "Hash-Mode": 12800,
+            "name": "MS-AzureSync PBKDF2-HMAC-SHA256",
+            "speed_hs": 33547300.000000004,
+            "relative_complexity_index": 0.0012982445351952128
+        },
+        "12900": {
+            "Hash-Mode": 12900,
+            "name": "Android FDE (Samsung DEK)",
+            "speed_hs": 920000.0,
+            "relative_complexity_index": 0.047339781408211254
+        },
+        "13000": {
+            "Hash-Mode": 13000,
+            "name": "RAR5",
+            "speed_hs": 114500.0,
+            "relative_complexity_index": 0.3803720427559333
+        },
+        "13100": {
+            "Hash-Mode": 13100,
+            "name": "Kerberos 5, etype 23, TGS-REP",
+            "speed_hs": 1369100000.0,
+            "relative_complexity_index": 3.181111598535853e-05
+        },
+        "13200": {
+            "Hash-Mode": 13200,
+            "name": "AxCrypt 1",
+            "speed_hs": 457000.0,
+            "relative_complexity_index": 0.09530109167517366
+        },
+        "13300": {
+            "Hash-Mode": 13300,
+            "name": "AxCrypt 1 in-memory SHA1",
+            "speed_hs": 19605900000.0,
+            "relative_complexity_index": 2.221402684679324e-06
+        },
+        "13400": {
+            "Hash-Mode": 13400,
+            "name": "KeePass (KDBX v2/v3)",
+            "speed_hs": 134700.0,
+            "relative_complexity_index": 0.3233303555720442
+        },
+        "13500": {
+            "Hash-Mode": 13500,
+            "name": "PeopleSoft PS_TOKEN",
+            "speed_hs": 15331700000.0,
+            "relative_complexity_index": 2.84068947967638e-06
+        },
+        "13600": {
+            "Hash-Mode": 13600,
+            "name": "WinZip",
+            "speed_hs": 8644600.0,
+            "relative_complexity_index": 0.00503812772083779
+        },
+        "13800": {
+            "Hash-Mode": 13800,
+            "name": "Windows Phone 8+ PIN/password",
+            "speed_hs": 2507400000.0,
+            "relative_complexity_index": 1.7369625466839897e-05
+        },
+        "13900": {
+            "Hash-Mode": 13900,
+            "name": "OpenCart",
+            "speed_hs": 5549100000.0,
+            "relative_complexity_index": 7.848587860293445e-06
+        },
+        "14000": {
+            "Hash-Mode": 14000,
+            "name": "DES (PT = $salt, key = $pass)",
+            "speed_hs": 63273400000.0,
+            "relative_complexity_index": 6.88323985996554e-07
+        },
+        "14100": {
+            "Hash-Mode": 14100,
+            "name": "3DES (PT = $salt, key = $pass)",
+            "speed_hs": 9191500000.0,
+            "relative_complexity_index": 4.738355969706181e-06
+        },
+        "14200": {
+            "Hash-Mode": 14200,
+            "name": "RACF KDFAES",
+            "speed_hs": 78226,
+            "relative_complexity_index": 0.5567534949448312
+        },
+        "14400": {
+            "Hash-Mode": 14400,
+            "name": "sha1(CX)",
+            "speed_hs": 1026300000.0,
+            "relative_complexity_index": 4.243651846005492e-05
+        },
+        "14500": {
+            "Hash-Mode": 14500,
+            "name": "Linux Kernel Crypto API (2.4)",
+            "speed_hs": 3736500000.0,
+            "relative_complexity_index": 1.1655987928691119e-05
+        },
+        "14600": {
+            "Hash-Mode": 14600,
+            "name": "LUKS v1 (legacy)",
+            "speed_hs": 27698,
+            "relative_complexity_index": 1.5724095203824957
+        },
+        "14700": {
+            "Hash-Mode": 14700,
+            "name": "iTunes backup < 10.0",
+            "speed_hs": 446200.0,
+            "relative_complexity_index": 0.09760779671796135
+        },
+        "14900": {
+            "Hash-Mode": 14900,
+            "name": "Skip32 (PT = $salt, key = $pass)",
+            "speed_hs": 20066100000.0,
+            "relative_complexity_index": 2.1704565857617754e-06
+        },
+        "15000": {
+            "Hash-Mode": 15000,
+            "name": "FileZilla Server >= 0.9.55",
+            "speed_hs": 3134400000.0,
+            "relative_complexity_index": 1.3895035380153893e-05
+        },
+        "15100": {
+            "Hash-Mode": 15100,
+            "name": "Juniper/NetBSD sha1crypt",
+            "speed_hs": 450200.0,
+            "relative_complexity_index": 0.09674055729798836
+        },
+        "15200": {
+            "Hash-Mode": 15200,
+            "name": "Blockchain, My Wallet, V2",
+            "speed_hs": 890700.0,
+            "relative_complexity_index": 0.04889704602622023
+        },
+        "15300": {
+            "Hash-Mode": 15300,
+            "name": "DPAPI masterkey file v1 (context 1 and 2)",
+            "speed_hs": 188900.0,
+            "relative_complexity_index": 0.2305590200929294
+        },
+        "15310": {
+            "Hash-Mode": 15310,
+            "name": "DPAPI masterkey file v1 (context 3)",
+            "speed_hs": 179700.0,
+            "relative_complexity_index": 0.24236282078772597
+        },
+        "15400": {
+            "Hash-Mode": 15400,
+            "name": "ChaCha20",
+            "speed_hs": 13329500000.0,
+            "relative_complexity_index": 3.2673842901499954e-06
+        },
+        "15500": {
+            "Hash-Mode": 15500,
+            "name": "JKS Java Key Store Private Keys (SHA1)",
+            "speed_hs": 20332700000.0,
+            "relative_complexity_index": 2.141997811188596e-06
+        },
+        "15900": {
+            "Hash-Mode": 15900,
+            "name": "DPAPI masterkey file v2 (context 1 and 2)",
+            "speed_hs": 110400.0,
+            "relative_complexity_index": 0.39449817840176055
+        },
+        "15910": {
+            "Hash-Mode": 15910,
+            "name": "DPAPI masterkey file v2 (context 3)",
+            "speed_hs": 83257,
+            "relative_complexity_index": 0.523110355832595
+        },
+        "16000": {
+            "Hash-Mode": 16000,
+            "name": "Tripcode",
+            "speed_hs": 708800000.0,
+            "relative_complexity_index": 6.144554020253154e-05
+        },
+        "16100": {
+            "Hash-Mode": 16100,
+            "name": "TACACS+",
+            "speed_hs": 44885200000.0,
+            "relative_complexity_index": 9.70310901935479e-07
+        },
+        "16200": {
+            "Hash-Mode": 16200,
+            "name": "Apple Secure Notes",
+            "speed_hs": 191400.0,
+            "relative_complexity_index": 0.22754753863925997
+        },
+        "16300": {
+            "Hash-Mode": 16300,
+            "name": "Ethereum Pre-Sale Wallet, PBKDF2-HMAC-SHA256",
+            "speed_hs": 1885900.0,
+            "relative_complexity_index": 0.023093800782413895
+        },
+        "16400": {
+            "Hash-Mode": 16400,
+            "name": "CRAM-MD5 Dovecot",
+            "speed_hs": 68317700000.0,
+            "relative_complexity_index": 6.375009535677337e-07
+        },
+        "16500": {
+            "Hash-Mode": 16500,
+            "name": "JWT (JSON Web Token)",
+            "speed_hs": 1821100000.0,
+            "relative_complexity_index": 2.3915544942921507e-05
+        },
+        "16501": {
+            "Hash-Mode": 16501,
+            "name": "Perl Mojolicious session cookie (HMAC-SHA256, >= v9.19)",
+            "speed_hs": 1819800000.0,
+            "relative_complexity_index": 2.3932629352431234e-05
+        },
+        "16600": {
+            "Hash-Mode": 16600,
+            "name": "Electrum Wallet (Salt-Type 1-3)",
+            "speed_hs": 2121600000.0,
+            "relative_complexity_index": 2.0528185753937765e-05
+        },
+        "16700": {
+            "Hash-Mode": 16700,
+            "name": "FileVault 2",
+            "speed_hs": 191700.0,
+            "relative_complexity_index": 0.22719143920476975
+        },
+        "16900": {
+            "Hash-Mode": 16900,
+            "name": "Ansible Vault",
+            "speed_hs": 382900.0,
+            "relative_complexity_index": 0.11374405561649088
+        },
+        "17010": {
+            "Hash-Mode": 17010,
+            "name": "GPG (AES-128/AES-256 (SHA-1($pass)))",
+            "speed_hs": 12999500.0,
+            "relative_complexity_index": 0.0033503287738416367
+        },
+        "17020": {
+            "Hash-Mode": 17020,
+            "name": "GPG (AES-128/AES-256 (SHA-512($pass)))",
+            "speed_hs": 12737,
+            "relative_complexity_index": 3.4193765325865084
+        },
+        "17030": {
+            "Hash-Mode": 17030,
+            "name": "GPG (AES-128/AES-256 (SHA-256($pass)))",
+            "speed_hs": 6431700.0,
+            "relative_complexity_index": 0.0067715532278486805
+        },
+        "17040": {
+            "Hash-Mode": 17040,
+            "name": "GPG (CAST5 (SHA-1($pass)))",
+            "speed_hs": 79522600.0,
+            "relative_complexity_index": 0.0005476757411799208
+        },
+        "17200": {
+            "Hash-Mode": 17200,
+            "name": "PKZIP (Compressed)",
+            "speed_hs": 1915900000.0,
+            "relative_complexity_index": 2.273218795112185e-05
+        },
+        "17210": {
+            "Hash-Mode": 17210,
+            "name": "PKZIP (Uncompressed)",
+            "speed_hs": 3780100000.0,
+            "relative_complexity_index": 1.152154675684621e-05
+        },
+        "17225": {
+            "Hash-Mode": 17225,
+            "name": "PKZIP (Mixed Multi-File)",
+            "speed_hs": 19545600000.0,
+            "relative_complexity_index": 2.228255919263382e-06
+        },
+        "17230": {
+            "Hash-Mode": 17230,
+            "name": "PKZIP (Mixed Multi-File Checksum-Only)",
+            "speed_hs": 26840300000.0,
+            "relative_complexity_index": 1.6226569336242278e-06
+        },
+        "17300": {
+            "Hash-Mode": 17300,
+            "name": "SHA3-224",
+            "speed_hs": 2074100000.0,
+            "relative_complexity_index": 2.0998311988599565e-05
+        },
+        "17400": {
+            "Hash-Mode": 17400,
+            "name": "SHA3-256",
+            "speed_hs": 2073699999.9999998,
+            "relative_complexity_index": 2.100236239357398e-05
+        },
+        "17500": {
+            "Hash-Mode": 17500,
+            "name": "SHA3-384",
+            "speed_hs": 2065800000.0000002,
+            "relative_complexity_index": 2.108267929884517e-05
+        },
+        "17600": {
+            "Hash-Mode": 17600,
+            "name": "SHA3-512",
+            "speed_hs": 2066300000.0000002,
+            "relative_complexity_index": 2.107757774551341e-05
+        },
+        "17700": {
+            "Hash-Mode": 17700,
+            "name": "Keccak-224",
+            "speed_hs": 2068300000.0000002,
+            "relative_complexity_index": 2.1057196197628173e-05
+        },
+        "17800": {
+            "Hash-Mode": 17800,
+            "name": "Keccak-256",
+            "speed_hs": 2068699999.9999998,
+            "relative_complexity_index": 2.105312461717715e-05
+        },
+        "17900": {
+            "Hash-Mode": 17900,
+            "name": "Keccak-384",
+            "speed_hs": 2067699999.9999998,
+            "relative_complexity_index": 2.1063306522007237e-05
+        },
+        "18000": {
+            "Hash-Mode": 18000,
+            "name": "Keccak-512",
+            "speed_hs": 2065199999.9999998,
+            "relative_complexity_index": 2.108880442356884e-05
+        },
+        "18100": {
+            "Hash-Mode": 18100,
+            "name": "TOTP (HMAC-SHA1)",
+            "speed_hs": 3979100000.0,
+            "relative_complexity_index": 1.0945339120794742e-05
+        },
+        "18200": {
+            "Hash-Mode": 18200,
+            "name": "Kerberos 5, etype 23, AS-REP",
+            "speed_hs": 1356100000.0,
+            "relative_complexity_index": 3.211606732214022e-05
+        },
+        "18300": {
+            "Hash-Mode": 18300,
+            "name": "Apple File System (APFS)",
+            "speed_hs": 191500.0,
+            "relative_complexity_index": 0.2274287148592917
+        },
+        "18400": {
+            "Hash-Mode": 18400,
+            "name": "Open Document Format (ODF) 1.2 (SHA-256, AE",
+            "speed_hs": 44785,
+            "relative_complexity_index": 0.9724818331038152
+        },
+        "18500": {
+            "Hash-Mode": 18500,
+            "name": "sha1(md5(md5($pass)))",
+            "speed_hs": 8166100000.0,
+            "relative_complexity_index": 5.333341361917483e-06
+        },
+        "18600": {
+            "Hash-Mode": 18600,
+            "name": "Open Document Format (ODF) 1.1 (SHA-1, Blowfish)",
+            "speed_hs": 1854000.0,
+            "relative_complexity_index": 0.023491153665347552
+        },
+        "18800": {
+            "Hash-Mode": 18800,
+            "name": "Blockchain, My Wallet, Second Password (SHA256)",
+            "speed_hs": 766400.0,
+            "relative_complexity_index": 0.05682750377812417
+        },
+        "18900": {
+            "Hash-Mode": 18900,
+            "name": "Android Backup",
+            "speed_hs": 447300.0,
+            "relative_complexity_index": 0.09736775965918702
+        },
+        "19000": {
+            "Hash-Mode": 19000,
+            "name": "QNX /etc/shadow (MD5)",
+            "speed_hs": 80255300.0,
+            "relative_complexity_index": 0.0005426756724547084
+        },
+        "19100": {
+            "Hash-Mode": 19100,
+            "name": "QNX /etc/shadow (SHA256)",
+            "speed_hs": 41444100.0,
+            "relative_complexity_index": 0.0010508757312996148
+        },
+        "19200": {
+            "Hash-Mode": 19200,
+            "name": "QNX /etc/shadow (SHA512)",
+            "speed_hs": 29097900.0,
+            "relative_complexity_index": 0.0014967608966816972
+        },
+        "19210": {
+            "Hash-Mode": 19210,
+            "name": "QNX 7 /etc/shadow (SHA512)",
+            "speed_hs": 346700.0,
+            "relative_complexity_index": 0.1256204179277599
+        },
+        "19300": {
+            "Hash-Mode": 19300,
+            "name": "sha1($salt1.$pass.$salt2)",
+            "speed_hs": 2948000000.0,
+            "relative_complexity_index": 1.4773608851951956e-05
+        },
+        "19500": {
+            "Hash-Mode": 19500,
+            "name": "Ruby on Rails Restful-Authentication",
+            "speed_hs": 236500000.0,
+            "relative_complexity_index": 0.0001841547522010755
+        },
+        "19600": {
+            "Hash-Mode": 19600,
+            "name": "Kerberos 5, etype 17, TGS-REP",
+            "speed_hs": 2187200.0,
+            "relative_complexity_index": 0.01991249035093012
+        },
+        "19700": {
+            "Hash-Mode": 19700,
+            "name": "Kerberos 5, etype 18, TGS-REP",
+            "speed_hs": 1087900.0,
+            "relative_complexity_index": 0.0400336417828425
+        },
+        "19800": {
+            "Hash-Mode": 19800,
+            "name": "Kerberos 5, etype 17, Pre-Auth",
+            "speed_hs": 2191800.0,
+            "relative_complexity_index": 0.019870699377477125
+        },
+        "19900": {
+            "Hash-Mode": 19900,
+            "name": "Kerberos 5, etype 18, Pre-Auth",
+            "speed_hs": 982600.0,
+            "relative_complexity_index": 0.0443238336001978
+        },
+        "20011": {
+            "Hash-Mode": 20011,
+            "name": "DiskCryptor SHA512 + XTS 512 bit",
+            "speed_hs": 1243100.0,
+            "relative_complexity_index": 0.03503547493810181
+        },
+        "20012": {
+            "Hash-Mode": 20012,
+            "name": "DiskCryptor SHA512 + XTS 1024 bit",
+            "speed_hs": 575800.0,
+            "relative_complexity_index": 0.07563841419860083
+        },
+        "20013": {
+            "Hash-Mode": 20013,
+            "name": "DiskCryptor SHA512 + XTS 1536 bit",
+            "speed_hs": 386600.0,
+            "relative_complexity_index": 0.11265545498074071
+        },
+        "20200": {
+            "Hash-Mode": 20200,
+            "name": "Python passlib pbkdf2-sha512",
+            "speed_hs": 56368,
+            "relative_complexity_index": 0.7726475818825284
+        },
+        "20300": {
+            "Hash-Mode": 20300,
+            "name": "Python passlib pbkdf2-sha256",
+            "speed_hs": 130800.00000000001,
+            "relative_complexity_index": 0.33297093956845836
+        },
+        "20400": {
+            "Hash-Mode": 20400,
+            "name": "Python passlib pbkdf2-sha1",
+            "speed_hs": 68127,
+            "relative_complexity_index": 0.6392854359586414
+        },
+        "20500": {
+            "Hash-Mode": 20500,
+            "name": "PKZIP Master Key",
+            "speed_hs": 224000000000.0,
+            "relative_complexity_index": 1.9443124506943912e-07
+        },
+        "20510": {
+            "Hash-Mode": 20510,
+            "name": "PKZIP Master Key (6 byte optimization)",
+            "speed_hs": 45443900000.0,
+            "relative_complexity_index": 9.583816286796326e-07
+        },
+        "20600": {
+            "Hash-Mode": 20600,
+            "name": "Oracle Transportation Management (SHA256)",
+            "speed_hs": 7380400.0,
+            "relative_complexity_index": 0.005901116321006228
+        },
+        "20710": {
+            "Hash-Mode": 20710,
+            "name": "sha256(sha256($pass).$salt)",
+            "speed_hs": 2536700000.0,
+            "relative_complexity_index": 1.716899865792343e-05
+        },
+        "20711": {
+            "Hash-Mode": 20711,
+            "name": "AuthMe sha256",
+            "speed_hs": 2523200000.0,
+            "relative_complexity_index": 1.7260858788662953e-05
+        },
+        "20712": {
+            "Hash-Mode": 20712,
+            "name": "RSA Security Analytics / NetWitness (sha256)",
+            "speed_hs": 2527900000.0,
+            "relative_complexity_index": 1.722876652381596e-05
+        },
+        "20720": {
+            "Hash-Mode": 20720,
+            "name": "sha256($salt.sha256($pass))",
+            "speed_hs": 2217100000.0,
+            "relative_complexity_index": 1.9643948804994975e-05
+        },
+        "20730": {
+            "Hash-Mode": 20730,
+            "name": "sha256(sha256($pass.$salt))",
+            "speed_hs": 2545300000.0,
+            "relative_complexity_index": 1.71109884475521e-05
+        },
+        "20800": {
+            "Hash-Mode": 20800,
+            "name": "sha256(md5($pass))",
+            "speed_hs": 6973100000.0,
+            "relative_complexity_index": 6.245801565380442e-06
+        },
+        "20900": {
+            "Hash-Mode": 20900,
+            "name": "md5(sha1($pass).md5($pass).sha1($pass))",
+            "speed_hs": 6948900000.0,
+            "relative_complexity_index": 6.2675529789685214e-06
+        },
+        "21000": {
+            "Hash-Mode": 21000,
+            "name": "BitShares v0.x - sha512(sha512_bin(pass))",
+            "speed_hs": 1477800000.0,
+            "relative_complexity_index": 2.9471240286611422e-05
+        },
+        "21100": {
+            "Hash-Mode": 21100,
+            "name": "sha1(md5($pass.$salt))",
+            "speed_hs": 11939700000.0,
+            "relative_complexity_index": 3.647712999116759e-06
+        },
+        "21200": {
+            "Hash-Mode": 21200,
+            "name": "md5(sha1($salt).md5($pass))",
+            "speed_hs": 14996900000.0,
+            "relative_complexity_index": 2.904106775103812e-06
+        },
+        "21300": {
+            "Hash-Mode": 21300,
+            "name": "md5($salt.sha1($salt.$pass))",
+            "speed_hs": 8942500000.0,
+            "relative_complexity_index": 4.87029341856912e-06
+        },
+        "21310": {
+            "Hash-Mode": 21310,
+            "name": "md5($salt1.sha1($salt2.$pass))",
+            "speed_hs": 8984900000.0,
+            "relative_complexity_index": 4.847310364673437e-06
+        },
+        "21400": {
+            "Hash-Mode": 21400,
+            "name": "sha256(sha256_bin($pass))",
+            "speed_hs": 4196399999.9999995,
+            "relative_complexity_index": 1.0378562314258499e-05
+        },
+        "21420": {
+            "Hash-Mode": 21420,
+            "name": "sha256($salt.sha256_bin($pass))",
+            "speed_hs": 2292900000.0,
+            "relative_complexity_index": 1.8994547906822958e-05
+        },
+        "21500": {
+            "Hash-Mode": 21500,
+            "name": "SolarWinds Orion",
+            "speed_hs": 169900.0,
+            "relative_complexity_index": 0.25634254794322753
+        },
+        "21501": {
+            "Hash-Mode": 21501,
+            "name": "SolarWinds Orion v2",
+            "speed_hs": 170200.0,
+            "relative_complexity_index": 0.2558907103146555
+        },
+        "21600": {
+            "Hash-Mode": 21600,
+            "name": "Web2py pbkdf2-sha512",
+            "speed_hs": 1416000.0,
+            "relative_complexity_index": 0.03075748509573048
+        },
+        "21700": {
+            "Hash-Mode": 21700,
+            "name": "Electrum Wallet (Salt-Type 4)",
+            "speed_hs": 1382500.0,
+            "relative_complexity_index": 0.031502784011250895
+        },
+        "21800": {
+            "Hash-Mode": 21800,
+            "name": "Electrum Wallet (Salt-Type 5)",
+            "speed_hs": 1364800.0,
+            "relative_complexity_index": 0.03191134151198297
+        },
+        "21900": {
+            "Hash-Mode": 21900,
+            "name": "md5(md5(md5($pass.$salt1)).$salt2)",
+            "speed_hs": 6321500000.0,
+            "relative_complexity_index": 6.889598812869471e-06
+        },
+        "22000": {
+            "Hash-Mode": 22000,
+            "name": "WPA-PBKDF2-PMKID+EAPOL",
+            "speed_hs": 1098000.0,
+            "relative_complexity_index": 0.03966539061525898
+        },
+        "22001": {
+            "Hash-Mode": 22001,
+            "name": "WPA-PMK-PMKID+EAPOL",
+            "speed_hs": 449200000.0,
+            "relative_complexity_index": 9.695591917977371e-05
+        },
+        "22100": {
+            "Hash-Mode": 22100,
+            "name": "BitLocker",
+            "speed_hs": 4234,
+            "relative_complexity_index": 10.286395582322712
+        },
+        "22200": {
+            "Hash-Mode": 22200,
+            "name": "Citrix NetScaler (SHA512)",
+            "speed_hs": 2976200000.0,
+            "relative_complexity_index": 1.463362640130178e-05
+        },
+        "22300": {
+            "Hash-Mode": 22300,
+            "name": "sha256($salt.$pass.$salt)",
+            "speed_hs": 7956700000.0,
+            "relative_complexity_index": 5.4737012700685414e-06
+        },
+        "22301": {
+            "Hash-Mode": 22301,
+            "name": "Telegram Mobile App Passcode (SHA256)",
+            "speed_hs": 7951000000.0,
+            "relative_complexity_index": 5.477625317010987e-06
+        },
+        "22400": {
+            "Hash-Mode": 22400,
+            "name": "AES Crypt (SHA256)",
+            "speed_hs": 895600.0,
+            "relative_complexity_index": 0.048629520874893216
+        },
+        "22500": {
+            "Hash-Mode": 22500,
+            "name": "MultiBit Classic .key (MD5)",
+            "speed_hs": 2252000000.0,
+            "relative_complexity_index": 1.9339519935858953e-05
+        },
+        "22600": {
+            "Hash-Mode": 22600,
+            "name": "Telegram Desktop < v2.1.14 (PBKDF2-HMAC-SHA1)",
+            "speed_hs": 318200.0,
+            "relative_complexity_index": 0.13687177528458316
+        },
+        "22800": {
+            "Hash-Mode": 22800,
+            "name": "Simpla CMS - md5($salt.$pass.md5($pass))",
+            "speed_hs": 9151100000.0,
+            "relative_complexity_index": 4.759274720585979e-06
+        },
+        "22911": {
+            "Hash-Mode": 22911,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($0$)",
+            "speed_hs": 1960400000.0,
+            "relative_complexity_index": 2.2216179807975088e-05
+        },
+        "22921": {
+            "Hash-Mode": 22921,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($6$)",
+            "speed_hs": 6347500000.0,
+            "relative_complexity_index": 6.861378321473708e-06
+        },
+        "22931": {
+            "Hash-Mode": 22931,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($1, $3$)",
+            "speed_hs": 3084900000.0,
+            "relative_complexity_index": 1.4117993742278311e-05
+        },
+        "22941": {
+            "Hash-Mode": 22941,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($4$)",
+            "speed_hs": 2606500000.0,
+            "relative_complexity_index": 1.670922650894086e-05
+        },
+        "22951": {
+            "Hash-Mode": 22951,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($5$)",
+            "speed_hs": 2194700000.0,
+            "relative_complexity_index": 1.984444292867105e-05
+        },
+        "23001": {
+            "Hash-Mode": 23001,
+            "name": "SecureZIP AES-128",
+            "speed_hs": 2940900000.0,
+            "relative_complexity_index": 1.4809275696403946e-05
+        },
+        "23002": {
+            "Hash-Mode": 23002,
+            "name": "SecureZIP AES-192",
+            "speed_hs": 2257600000.0,
+            "relative_complexity_index": 1.9291548057917417e-05
+        },
+        "23003": {
+            "Hash-Mode": 23003,
+            "name": "SecureZIP AES-256",
+            "speed_hs": 1896800000.0,
+            "relative_complexity_index": 2.2961091783822417e-05
+        },
+        "23100": {
+            "Hash-Mode": 23100,
+            "name": "Apple Keychain",
+            "speed_hs": 4393500.0,
+            "relative_complexity_index": 0.009912962079334097
+        },
+        "23200": {
+            "Hash-Mode": 23200,
+            "name": "XMPP SCRAM PBKDF2-SHA1",
+            "speed_hs": 2176900.0,
+            "relative_complexity_index": 0.02000670627752968
+        },
+        "23300": {
+            "Hash-Mode": 23300,
+            "name": "Apple iWork",
+            "speed_hs": 2215800.0,
+            "relative_complexity_index": 0.01965547382234604
+        },
+        "23400": {
+            "Hash-Mode": 23400,
+            "name": "Bitwarden",
+            "speed_hs": 37890,
+            "relative_complexity_index": 1.1494483741238946
+        },
+        "23500": {
+            "Hash-Mode": 23500,
+            "name": "AxCrypt 2 AES-128",
+            "speed_hs": 197200.0,
+            "relative_complexity_index": 0.22085496397339938
+        },
+        "23600": {
+            "Hash-Mode": 23600,
+            "name": "AxCrypt 2 AES-256",
+            "speed_hs": 103500.0,
+            "relative_complexity_index": 0.42079805696187783
+        },
+        "23700": {
+            "Hash-Mode": 23700,
+            "name": "RAR3-p (Uncompressed)",
+            "speed_hs": 158900.0,
+            "relative_complexity_index": 0.2740880987763018
+        },
+        "23800": {
+            "Hash-Mode": 23800,
+            "name": "RAR3-p (Compressed)",
+            "speed_hs": 41911,
+            "relative_complexity_index": 1.0391686883050837
+        },
+        "23900": {
+            "Hash-Mode": 23900,
+            "name": "BestCrypt v3 Volume Encryption",
+            "speed_hs": 6352300.0,
+            "relative_complexity_index": 0.0068561936456959455
+        },
+        "24100": {
+            "Hash-Mode": 24100,
+            "name": "MongoDB ServerKey SCRAM-SHA-1",
+            "speed_hs": 898800.0,
+            "relative_complexity_index": 0.04845638506403467
+        },
+        "24200": {
+            "Hash-Mode": 24200,
+            "name": "MongoDB ServerKey SCRAM-SHA-256",
+            "speed_hs": 254700.0,
+            "relative_complexity_index": 0.1709956768573002
+        },
+        "24300": {
+            "Hash-Mode": 24300,
+            "name": "sha1($salt.sha1($pass.$salt))",
+            "speed_hs": 7837900000.0,
+            "relative_complexity_index": 5.5566668234545426e-06
+        },
+        "24410": {
+            "Hash-Mode": 24410,
+            "name": "PKCS#8 Private Keys (PBKDF2-HMAC-SHA1 + 3DES/AES)",
+            "speed_hs": 2187300.0,
+            "relative_complexity_index": 0.019911579982423242
+        },
+        "24420": {
+            "Hash-Mode": 24420,
+            "name": "PKCS#8 Private Keys (PBKDF2-HMAC-SHA256 + 3DES/AES)",
+            "speed_hs": 1860200.0,
+            "relative_complexity_index": 0.023412858238659476
+        },
+        "24500": {
+            "Hash-Mode": 24500,
+            "name": "Telegram Desktop >= v2.1.14 (PBKDF2-HMAC-SHA512)",
+            "speed_hs": 4727,
+            "relative_complexity_index": 9.213581319135681
+        },
+        "24600": {
+            "Hash-Mode": 24600,
+            "name": "SQLCipher",
+            "speed_hs": 68944,
+            "relative_complexity_index": 0.6317097774360984
+        },
+        "24700": {
+            "Hash-Mode": 24700,
+            "name": "Stuffit5",
+            "speed_hs": 23242800000.0,
+            "relative_complexity_index": 1.873810336773296e-06
+        },
+        "24800": {
+            "Hash-Mode": 24800,
+            "name": "Umbraco HMAC-SHA1",
+            "speed_hs": 4486500000.0,
+            "relative_complexity_index": 9.70747774335325e-06
+        },
+        "24900": {
+            "Hash-Mode": 24900,
+            "name": "Dahua Authentication MD5",
+            "speed_hs": 34948800000.0,
+            "relative_complexity_index": 1.2461829560830232e-06
+        },
+        "24901": {
+            "Hash-Mode": 24901,
+            "name": "Besder Authentication MD5",
+            "speed_hs": 33347199999.999996,
+            "relative_complexity_index": 1.306034656449548e-06
+        },
+        "25000": {
+            "Hash-Mode": 25000,
+            "name": "SNMPv3 HMAC-MD5-96/HMAC-SHA1-96",
+            "speed_hs": 479400.0,
+            "relative_complexity_index": 0.09084814120891606
+        },
+        "25100": {
+            "Hash-Mode": 25100,
+            "name": "SNMPv3 HMAC-MD5-96",
+            "speed_hs": 1451200.0,
+            "relative_complexity_index": 0.030011438048204494
+        },
+        "25200": {
+            "Hash-Mode": 25200,
+            "name": "SNMPv3 HMAC-SHA1-96",
+            "speed_hs": 862500.0,
+            "relative_complexity_index": 0.050495766835425344
+        },
+        "25300": {
+            "Hash-Mode": 25300,
+            "name": "MS Office 2016 - SheetProtection",
+            "speed_hs": 28344,
+            "relative_complexity_index": 1.5365720750618954
+        },
+        "25400": {
+            "Hash-Mode": 25400,
+            "name": "PDF 1.4 - 1.6 (Acrobat 5 - 8) - user and owner pass",
+            "speed_hs": 66747000.0,
+            "relative_complexity_index": 0.0006525027176585368
+        },
+        "25500": {
+            "Hash-Mode": 25500,
+            "name": "Stargazer Stellar Wallet XLM",
+            "speed_hs": 924600.0,
+            "relative_complexity_index": 0.0471042601076729
+        },
+        "25700": {
+            "Hash-Mode": 25700,
+            "name": "MurmurHash",
+            "speed_hs": 249100000000.0,
+            "relative_complexity_index": 1.7483981893036677e-07
+        },
+        "25900": {
+            "Hash-Mode": 25900,
+            "name": "KNX IP Secure - Device Authentication Code",
+            "speed_hs": 58353,
+            "relative_complexity_index": 0.7463643496573332
+        },
+        "26000": {
+            "Hash-Mode": 26000,
+            "name": "Mozilla key3.db",
+            "speed_hs": 754600000.0,
+            "relative_complexity_index": 5.771613953823796e-05
+        },
+        "26100": {
+            "Hash-Mode": 26100,
+            "name": "Mozilla key4.db",
+            "speed_hs": 382400.0,
+            "relative_complexity_index": 0.11389277953858358
+        },
+        "26200": {
+            "Hash-Mode": 26200,
+            "name": "OpenEdge Progress Encode",
+            "speed_hs": 109500000.0,
+            "relative_complexity_index": 0.00039774062918314487
+        },
+        "26300": {
+            "Hash-Mode": 26300,
+            "name": "FortiGate256 (FortiOS256)",
+            "speed_hs": 4520400000.0,
+            "relative_complexity_index": 9.634678102724176e-06
+        },
+        "26401": {
+            "Hash-Mode": 26401,
+            "name": "AES-128-ECB NOKDF (PT = $salt, key = $pass)",
+            "speed_hs": 8601300000.0,
+            "relative_complexity_index": 5.063490274209057e-06
+        },
+        "26402": {
+            "Hash-Mode": 26402,
+            "name": "AES-192-ECB NOKDF (PT = $salt, key = $pass)",
+            "speed_hs": 7529700000.0,
+            "relative_complexity_index": 5.784108117926924e-06
+        },
+        "26403": {
+            "Hash-Mode": 26403,
+            "name": "AES-256-ECB NOKDF (PT = $salt, key = $pass)",
+            "speed_hs": 6117100000.0,
+            "relative_complexity_index": 7.1198114949166036e-06
+        },
+        "26500": {
+            "Hash-Mode": 26500,
+            "name": "iPhone passcode (UID key + System Keybag)",
+            "speed_hs": 95837,
+            "relative_complexity_index": 0.45444451407655045
+        },
+        "26600": {
+            "Hash-Mode": 26600,
+            "name": "MetaMask Wallet (needs all data, checks AES-GCM tag)",
+            "speed_hs": 381200.0,
+            "relative_complexity_index": 0.1142513087501426
+        },
+        "26610": {
+            "Hash-Mode": 26610,
+            "name": "MetaMask Wallet (short hash, plaintext check)",
+            "speed_hs": 381800.0,
+            "relative_complexity_index": 0.11407176242942473
+        },
+        "26700": {
+            "Hash-Mode": 26700,
+            "name": "SNMPv3 HMAC-SHA224-128",
+            "speed_hs": 405600.0,
+            "relative_complexity_index": 0.10737820240521291
+        },
+        "26800": {
+            "Hash-Mode": 26800,
+            "name": "SNMPv3 HMAC-SHA256-192",
+            "speed_hs": 406900.0,
+            "relative_complexity_index": 0.1070351410556755
+        },
+        "26900": {
+            "Hash-Mode": 26900,
+            "name": "SNMPv3 HMAC-SHA384-256",
+            "speed_hs": 265500.0,
+            "relative_complexity_index": 0.16403992051056254
+        },
+        "27000": {
+            "Hash-Mode": 27000,
+            "name": "NetNTLMv1 / NetNTLMv1+ESS (NT)",
+            "speed_hs": 467500000.0,
+            "relative_complexity_index": 9.316063934877937e-05
+        },
+        "27100": {
+            "Hash-Mode": 27100,
+            "name": "NetNTLMv2 (NT)",
+            "speed_hs": 444500000.0,
+            "relative_complexity_index": 9.798109987751261e-05
+        },
+        "27200": {
+            "Hash-Mode": 27200,
+            "name": "Ruby on Rails Restful Auth (one round, no sitekey)",
+            "speed_hs": 18810900000.0,
+            "relative_complexity_index": 2.315285228008993e-06
+        },
+        "27300": {
+            "Hash-Mode": 27300,
+            "name": "SNMPv3 HMAC-SHA512-384",
+            "speed_hs": 264500.0,
+            "relative_complexity_index": 0.16466010924595223
+        },
+        "27400": {
+            "Hash-Mode": 27400,
+            "name": "VMware VMX (PBKDF2-HMAC-SHA1 + AES-256-CBC)",
+            "speed_hs": 446100.0,
+            "relative_complexity_index": 0.09762967696829043
+        },
+        "27500": {
+            "Hash-Mode": 27500,
+            "name": "VirtualBox (PBKDF2-HMAC-SHA256 & AES-128-XTS)",
+            "speed_hs": 13638,
+            "relative_complexity_index": 3.193474035456398
+        },
+        "27600": {
+            "Hash-Mode": 27600,
+            "name": "VirtualBox (PBKDF2-HMAC-SHA256 & AES-256-XTS)",
+            "speed_hs": 10464,
+            "relative_complexity_index": 4.16213674460573
+        },
+        "27800": {
+            "Hash-Mode": 27800,
+            "name": "MurmurHash3",
+            "speed_hs": 219500000000.0,
+            "relative_complexity_index": 1.9841730704124992e-07
+        },
+        "27900": {
+            "Hash-Mode": 27900,
+            "name": "CRC32C",
+            "speed_hs": 17910000000.0,
+            "relative_complexity_index": 2.4317475653575856e-06
+        },
+        "28000": {
+            "Hash-Mode": 28000,
+            "name": "CRC64Jones",
+            "speed_hs": 98613800000.0,
+            "relative_complexity_index": 4.4164811512744016e-07
+        },
+        "28100": {
+            "Hash-Mode": 28100,
+            "name": "Windows Hello PIN/Password",
+            "speed_hs": 379200.0,
+            "relative_complexity_index": 0.11485390004101886
+        },
+        "28300": {
+            "Hash-Mode": 28300,
+            "name": "Teamspeak 3 (channel hash)",
+            "speed_hs": 3648300000.0,
+            "relative_complexity_index": 1.193777893691702e-05
+        },
+        "28501": {
+            "Hash-Mode": 28501,
+            "name": "Bitcoin WIF private key (P2PKH), compressed",
+            "speed_hs": 181800000000.0,
+            "relative_complexity_index": 2.3956325025057404e-07
+        },
+        "28502": {
+            "Hash-Mode": 28502,
+            "name": "Bitcoin WIF private key (P2PKH), uncompressed",
+            "speed_hs": 360100000000.0,
+            "relative_complexity_index": 1.2094584530839866e-07
+        },
+        "28503": {
+            "Hash-Mode": 28503,
+            "name": "Bitcoin WIF private key (P2WPKH, Bech32), compressed",
+            "speed_hs": 173600000000.0,
+            "relative_complexity_index": 2.5087902589605047e-07
+        },
+        "28504": {
+            "Hash-Mode": 28504,
+            "name": "Bitcoin WIF private key (P2WPKH, Bech32), uncompressed",
+            "speed_hs": 359600000000.0,
+            "relative_complexity_index": 1.211140125015416e-07
+        },
+        "28505": {
+            "Hash-Mode": 28505,
+            "name": "Bitcoin WIF private key (P2SH(P2WPKH)), compressed",
+            "speed_hs": 183000000000.0,
+            "relative_complexity_index": 2.379923436915539e-07
+        },
+        "28506": {
+            "Hash-Mode": 28506,
+            "name": "Bitcoin WIF private key (P2SH(P2WPKH)), uncompressed",
+            "speed_hs": 366400000000.0,
+            "relative_complexity_index": 1.1886626336122915e-07
+        },
+        "28600": {
+            "Hash-Mode": 28600,
+            "name": "PostgreSQL SCRAM-SHA-256",
+            "speed_hs": 935500.0,
+            "relative_complexity_index": 0.04655542372587318
+        },
+        "28700": {
+            "Hash-Mode": 28700,
+            "name": "Amazon AWS Signature Version 4",
+            "speed_hs": 258500000.0,
+            "relative_complexity_index": 0.00016848200733289887
+        },
+        "28800": {
+            "Hash-Mode": 28800,
+            "name": "Kerberos 5, etype 17, DB",
+            "speed_hs": 2199900.0,
+            "relative_complexity_index": 0.019797535749604238
+        },
+        "28900": {
+            "Hash-Mode": 28900,
+            "name": "Kerberos 5, etype 18, DB",
+            "speed_hs": 1080700.0,
+            "relative_complexity_index": 0.04030035985523675
+        },
+        "29000": {
+            "Hash-Mode": 29000,
+            "name": "sha1($salt.sha1(utf16le($username).':'.utf16le($pass)))",
+            "speed_hs": 7266800000.0,
+            "relative_complexity_index": 5.993366942196616e-06
+        },
+        "29100": {
+            "Hash-Mode": 29100,
+            "name": "Flask Session Cookie ($salt.$salt.$pass)",
+            "speed_hs": 1675300000.0,
+            "relative_complexity_index": 2.599689541906187e-05
+        },
+        "29200": {
+            "Hash-Mode": 29200,
+            "name": "Radmin3",
+            "speed_hs": 2168700.0,
+            "relative_complexity_index": 0.020082352974387586
+        },
+        "29311": {
+            "Hash-Mode": 29311,
+            "name": "TrueCrypt RIPEMD160 + XTS 512 bit",
+            "speed_hs": 819300.0,
+            "relative_complexity_index": 0.053158304522829686
+        },
+        "29312": {
+            "Hash-Mode": 29312,
+            "name": "TrueCrypt RIPEMD160 + XTS 1024 bit",
+            "speed_hs": 444600.0,
+            "relative_complexity_index": 0.09795906184335214
+        },
+        "29313": {
+            "Hash-Mode": 29313,
+            "name": "TrueCrypt RIPEMD160 + XTS 1536 bit",
+            "speed_hs": 303500.0,
+            "relative_complexity_index": 0.1435011495734905
+        },
+        "29321": {
+            "Hash-Mode": 29321,
+            "name": "TrueCrypt SHA512 + XTS 512 bit",
+            "speed_hs": 1249700.0,
+            "relative_complexity_index": 0.03485044322281697
+        },
+        "29322": {
+            "Hash-Mode": 29322,
+            "name": "TrueCrypt SHA512 + XTS 1024 bit",
+            "speed_hs": 590600.0,
+            "relative_complexity_index": 0.07374297137750484
+        },
+        "29323": {
+            "Hash-Mode": 29323,
+            "name": "TrueCrypt SHA512 + XTS 1536 bit",
+            "speed_hs": 387500.0,
+            "relative_complexity_index": 0.1123938036014306
+        },
+        "29331": {
+            "Hash-Mode": 29331,
+            "name": "TrueCrypt Whirlpool + XTS 512 bit",
+            "speed_hs": 166700.0,
+            "relative_complexity_index": 0.26126334070518514
+        },
+        "29332": {
+            "Hash-Mode": 29332,
+            "name": "TrueCrypt Whirlpool + XTS 1024 bit",
+            "speed_hs": 82329,
+            "relative_complexity_index": 0.5290067764160181
+        },
+        "29333": {
+            "Hash-Mode": 29333,
+            "name": "TrueCrypt Whirlpool + XTS 1536 bit",
+            "speed_hs": 54616,
+            "relative_complexity_index": 0.7974329664485564
+        },
+        "29341": {
+            "Hash-Mode": 29341,
+            "name": "TrueCrypt RIPEMD160 + XTS 512 bit + boot-mode",
+            "speed_hs": 1521700.0,
+            "relative_complexity_index": 0.028621015243184837
+        },
+        "29342": {
+            "Hash-Mode": 29342,
+            "name": "TrueCrypt RIPEMD160 + XTS 1024 bit + boot-mode",
+            "speed_hs": 788500.0,
+            "relative_complexity_index": 0.055234748123721436
+        },
+        "29343": {
+            "Hash-Mode": 29343,
+            "name": "TrueCrypt RIPEMD160 + XTS 1536 bit + boot-mode",
+            "speed_hs": 530400.0,
+            "relative_complexity_index": 0.08211274301575106
+        },
+        "29511": {
+            "Hash-Mode": 29511,
+            "name": "LUKS v1 SHA-1 + AES",
+            "speed_hs": 59907,
+            "relative_complexity_index": 0.7270035036899588
+        },
+        "29512": {
+            "Hash-Mode": 29512,
+            "name": "LUKS v1 SHA-1 + Serpent",
+            "speed_hs": 29763,
+            "relative_complexity_index": 1.4633134729548218
+        },
+        "29513": {
+            "Hash-Mode": 29513,
+            "name": "LUKS v1 SHA-1 + Twofish",
+            "speed_hs": 30010,
+            "relative_complexity_index": 1.4512695400051436
+        },
+        "29521": {
+            "Hash-Mode": 29521,
+            "name": "LUKS v1 SHA-256 + AES",
+            "speed_hs": 41821,
+            "relative_complexity_index": 1.041405009338714
+        },
+        "29522": {
+            "Hash-Mode": 29522,
+            "name": "LUKS v1 SHA-256 + Serpent",
+            "speed_hs": 20862,
+            "relative_complexity_index": 2.0876521376452093
+        },
+        "29523": {
+            "Hash-Mode": 29523,
+            "name": "LUKS v1 SHA-256 + Twofish",
+            "speed_hs": 41878,
+            "relative_complexity_index": 1.039987556606198
+        },
+        "29531": {
+            "Hash-Mode": 29531,
+            "name": "LUKS v1 SHA-512 + AES",
+            "speed_hs": 20057,
+            "relative_complexity_index": 2.171441336967361
+        },
+        "29532": {
+            "Hash-Mode": 29532,
+            "name": "LUKS v1 SHA-512 + Serpent",
+            "speed_hs": 20065,
+            "relative_complexity_index": 2.1705755741616923
+        },
+        "29533": {
+            "Hash-Mode": 29533,
+            "name": "LUKS v1 SHA-512 + Twofish",
+            "speed_hs": 19967,
+            "relative_complexity_index": 2.181228972582479
+        },
+        "29541": {
+            "Hash-Mode": 29541,
+            "name": "LUKS v1 RIPEMD-160 + AES",
+            "speed_hs": 33715,
+            "relative_complexity_index": 1.2917870056519165
+        },
+        "29542": {
+            "Hash-Mode": 29542,
+            "name": "LUKS v1 RIPEMD-160 + Serpent",
+            "speed_hs": 33246,
+            "relative_complexity_index": 1.3100101935737942
+        },
+        "29543": {
+            "Hash-Mode": 29543,
+            "name": "LUKS v1 RIPEMD-160 + Twofish",
+            "speed_hs": 66505,
+            "relative_complexity_index": 0.654877060304554
+        },
+        "29600": {
+            "Hash-Mode": 29600,
+            "name": "Terra Station Wallet (AES256-CBC(PBKDF2($pass)))",
+            "speed_hs": 39514300.0,
+            "relative_complexity_index": 0.0011021984166631918
+        },
+        "29700": {
+            "Hash-Mode": 29700,
+            "name": "KeePass (KDBX v2/v3) - keyfile onl",
+            "speed_hs": 57350,
+            "relative_complexity_index": 0.759417591901558
+        },
+        "29910": {
+            "Hash-Mode": 29910,
+            "name": "ENCsecurity Datavault (PBKDF2/no keychain)",
+            "speed_hs": 38279,
+            "relative_complexity_index": 1.1377674154380826
+        },
+        "29920": {
+            "Hash-Mode": 29920,
+            "name": "ENCsecurity Datavault (PBKDF2/keychain)",
+            "speed_hs": 9544,
+            "relative_complexity_index": 4.563348585032938
+        },
+        "29930": {
+            "Hash-Mode": 29930,
+            "name": "ENCsecurity Datavault (MD5/no keychain)",
+            "speed_hs": 40354000.0,
+            "relative_complexity_index": 0.0010792634904979522
+        },
+        "29940": {
+            "Hash-Mode": 29940,
+            "name": "ENCsecurity Datavault (MD5/keychain)",
+            "speed_hs": 31869500.0,
+            "relative_complexity_index": 0.0013665918478656509
+        },
+        "30000": {
+            "Hash-Mode": 30000,
+            "name": "Python Werkzeug MD5 (HMAC-MD5 (key = $salt))",
+            "speed_hs": 22929600000.0,
+            "relative_complexity_index": 1.8994050875529604e-06
+        },
+        "30120": {
+            "Hash-Mode": 30120,
+            "name": "Python Werkzeug SHA256 (HMAC-SHA256 (key = $salt))",
+            "speed_hs": 3984700000.0,
+            "relative_complexity_index": 1.0929956808681798e-05
+        },
+        "30420": {
+            "Hash-Mode": 30420,
+            "name": "DANE RFC7929/RFC8162 SHA2-256",
+            "speed_hs": 8208200000.000001,
+            "relative_complexity_index": 5.305986561676659e-06
+        },
+        "30500": {
+            "Hash-Mode": 30500,
+            "name": "md5(md5($salt).md5(md5($pass)))",
+            "speed_hs": 10404500000.0,
+            "relative_complexity_index": 4.185938670340177e-06
+        },
+        "30700": {
+            "Hash-Mode": 30700,
+            "name": "Anope IRC Services (enc_sha256)",
+            "speed_hs": 9352500000.0,
+            "relative_complexity_index": 4.656786837268576e-06
+        },
+        "30901": {
+            "Hash-Mode": 30901,
+            "name": "Bitcoin raw private key (P2PKH), compressed",
+            "speed_hs": 3965300.0,
+            "relative_complexity_index": 0.010983430987706948
+        },
+        "30902": {
+            "Hash-Mode": 30902,
+            "name": "Bitcoin raw private key (P2PKH), uncompressed",
+            "speed_hs": 3477500.0,
+            "relative_complexity_index": 0.012524111831935114
+        },
+        "30903": {
+            "Hash-Mode": 30903,
+            "name": "Bitcoin raw private key (P2WPKH, Bech32), compressed",
+            "speed_hs": 3980500.0,
+            "relative_complexity_index": 0.01094148948512859
+        },
+        "30904": {
+            "Hash-Mode": 30904,
+            "name": "Bitcoin raw private key (P2WPKH, Bech32), uncompressed",
+            "speed_hs": 3943300.0,
+            "relative_complexity_index": 0.011044708466399806
+        },
+        "30905": {
+            "Hash-Mode": 30905,
+            "name": "Bitcoin raw private key (P2SH(P2WPKH)), compressed",
+            "speed_hs": 3850500.0,
+            "relative_complexity_index": 0.011310894402169681
+        },
+        "30906": {
+            "Hash-Mode": 30906,
+            "name": "Bitcoin raw private key (P2SH(P2WPKH)), uncompressed",
+            "speed_hs": 3895600.0,
+            "relative_complexity_index": 0.011179946322916714
+        },
+        "31000": {
+            "Hash-Mode": 31000,
+            "name": "BLAKE2s-256",
+            "speed_hs": 13715400000.0,
+            "relative_complexity_index": 3.175452330632308e-06
+        },
+        "31100": {
+            "Hash-Mode": 31100,
+            "name": "ShangMi 3 (SM3)",
+            "speed_hs": 8782800000.0,
+            "relative_complexity_index": 4.958851265604859e-06
+        },
+        "31200": {
+            "Hash-Mode": 31200,
+            "name": "Veeam VBK",
+            "speed_hs": 298100.0,
+            "relative_complexity_index": 0.1461006336650599
+        },
+        "31300": {
+            "Hash-Mode": 31300,
+            "name": "MS SNTP",
+            "speed_hs": 16732200000.0,
+            "relative_complexity_index": 2.6029212473885296e-06
+        },
+        "31400": {
+            "Hash-Mode": 31400,
+            "name": "SecureCRT MasterPassphrase v2",
+            "speed_hs": 4535200000.0,
+            "relative_complexity_index": 9.603236658924492e-06
+        },
+        "31500": {
+            "Hash-Mode": 31500,
+            "name": "Domain Cached Credentials (DCC), MS Cache (NT)",
+            "speed_hs": 440800000.0,
+            "relative_complexity_index": 9.88035365144155e-05
+        },
+        "31600": {
+            "Hash-Mode": 31600,
+            "name": "Domain Cached Credentials 2 (DCC2), MS Cache 2, (NT)",
+            "speed_hs": 877400.0,
+            "relative_complexity_index": 0.049638248114376976
+        },
+        "31700": {
+            "Hash-Mode": 31700,
+            "name": "md5(md5(md5($pass).$salt1).$salt2)",
+            "speed_hs": 9343600000.0,
+            "relative_complexity_index": 4.661222536875975e-06
+        },
+        "31800": {
+            "Hash-Mode": 31800,
+            "name": "1Password, mobilekeychain (1Password 8)",
+            "speed_hs": 38274,
+            "relative_complexity_index": 1.1379160499439398
+        },
+        "31900": {
+            "Hash-Mode": 31900,
+            "name": "MetaMask Mobile Wallet",
+            "speed_hs": 284200.0,
+            "relative_complexity_index": 0.15324630153256283
+        },
+        "32000": {
+            "Hash-Mode": 32000,
+            "name": "NetIQ SSPR (MD5)",
+            "speed_hs": 450800.0,
+            "relative_complexity_index": 0.09661179879226789
+        },
+        "32010": {
+            "Hash-Mode": 32010,
+            "name": "NetIQ SSPR (SHA1)",
+            "speed_hs": 179500.0,
+            "relative_complexity_index": 0.24263286292787947
+        },
+        "32020": {
+            "Hash-Mode": 32020,
+            "name": "NetIQ SSPR (SHA-1 with Salt)",
+            "speed_hs": 179600.0,
+            "relative_complexity_index": 0.24249776667903317
+        },
+        "32030": {
+            "Hash-Mode": 32030,
+            "name": "NetIQ SSPR (SHA-256 with Salt)",
+            "speed_hs": 76365,
+            "relative_complexity_index": 0.5703214678917614
+        },
+        "32031": {
+            "Hash-Mode": 32031,
+            "name": "Adobe AEM (SSPR, SHA-256 with Salt)",
+            "speed_hs": 7519000.0,
+            "relative_complexity_index": 0.0057923392599487115
+        },
+        "32040": {
+            "Hash-Mode": 32040,
+            "name": "NetIQ SSPR (SHA-512 with Salt)",
+            "speed_hs": 28518,
+            "relative_complexity_index": 1.5271968193966745
+        },
+        "32041": {
+            "Hash-Mode": 32041,
+            "name": "Adobe AEM (SSPR, SHA-512 with Salt)",
+            "speed_hs": 2830700.0,
+            "relative_complexity_index": 0.01538580524094901
+        },
+        "32050": {
+            "Hash-Mode": 32050,
+            "name": "NetIQ SSPR (PBKDF2WithHmacSHA1)",
+            "speed_hs": 90073,
+            "relative_complexity_index": 0.48352557254176454
+        },
+        "32060": {
+            "Hash-Mode": 32060,
+            "name": "NetIQ SSPR (PBKDF2WithHmacSHA256)",
+            "speed_hs": 38171,
+            "relative_complexity_index": 1.1409865839394921
+        },
+        "32070": {
+            "Hash-Mode": 32070,
+            "name": "NetIQ SSPR (PBKDF2WithHmacSHA512)",
+            "speed_hs": 14187,
+            "relative_complexity_index": 3.0698948964230888
+        },
+        "32100": {
+            "Hash-Mode": 32100,
+            "name": "Kerberos 5, etype 17, AS-REP",
+            "speed_hs": 2184300.0,
+            "relative_complexity_index": 0.01993892729732837
+        },
+        "32200": {
+            "Hash-Mode": 32200,
+            "name": "Kerberos 5, etype 18, AS-REP",
+            "speed_hs": 1084500.0,
+            "relative_complexity_index": 0.040159150664411586
+        },
+        "32300": {
+            "Hash-Mode": 32300,
+            "name": "Empire CMS (Admin password)",
+            "speed_hs": 5335700000.0,
+            "relative_complexity_index": 8.162490187895563e-06
+        },
+        "32410": {
+            "Hash-Mode": 32410,
+            "name": "sha512(sha512($pass).$salt)",
+            "speed_hs": 582500000.0,
+            "relative_complexity_index": 7.476841012112337e-05
+        },
+        "32420": {
+            "Hash-Mode": 32420,
+            "name": "sha512(sha512_bin($pass).$salt)",
+            "speed_hs": 794600000.0,
+            "relative_complexity_index": 5.4810720986099116e-05
+        },
+        "32500": {
+            "Hash-Mode": 32500,
+            "name": "Dogechain.info Wallet",
+            "speed_hs": 762400.0,
+            "relative_complexity_index": 0.0571256543750713
+        },
+        "32600": {
+            "Hash-Mode": 32600,
+            "name": "CubeCart (whirlpool($salt.$pass.$salt))",
+            "speed_hs": 1094800000.0,
+            "relative_complexity_index": 3.978132891446325e-05
+        },
+        "32700": {
+            "Hash-Mode": 32700,
+            "name": "Kremlin Encrypt 3.0 w/NewDES",
+            "speed_hs": 1185600.0,
+            "relative_complexity_index": 0.036734648191257054
+        },
+        "32800": {
+            "Hash-Mode": 32800,
+            "name": "md5(sha1(md5($pass)))",
+            "speed_hs": 8602900000.0,
+            "relative_complexity_index": 5.0625485470660316e-06
+        },
+        "32900": {
+            "Hash-Mode": 32900,
+            "name": "PBKDF1-SHA1",
+            "speed_hs": 17401200.0,
+            "relative_complexity_index": 0.002502850314665331
+        },
+        "33000": {
+            "Hash-Mode": 33000,
+            "name": "md5($salt1.$pass.$salt2)",
+            "speed_hs": 5688100000.0,
+            "relative_complexity_index": 7.656792056320099e-06
+        },
+        "33100": {
+            "Hash-Mode": 33100,
+            "name": "md5($salt.md5($pass).$salt)",
+            "speed_hs": 12576000000.0,
+            "relative_complexity_index": 3.4631519478017146e-06
+        },
+        "33300": {
+            "Hash-Mode": 33300,
+            "name": "HMAC-BLAKE2S (key = $pass)",
+            "speed_hs": 1252300000.0,
+            "relative_complexity_index": 3.477808743556205e-05
+        },
+        "33400": {
+            "Hash-Mode": 33400,
+            "name": "mega.nz password-protected link (PBKDF2-HMAC-SHA512)",
+            "speed_hs": 13777,
+            "relative_complexity_index": 3.1612541841877304
+        },
+        "33500": {
+            "Hash-Mode": 33500,
+            "name": "RC4 40-bit DropN",
+            "speed_hs": 1742700000.0,
+            "relative_complexity_index": 2.499144941501943e-05
+        },
+        "33501": {
+            "Hash-Mode": 33501,
+            "name": "RC4 72-bit DropN",
+            "speed_hs": 1765000000.0,
+            "relative_complexity_index": 2.467569342524326e-05
+        },
+        "33502": {
+            "Hash-Mode": 33502,
+            "name": "RC4 104-bit DropN",
+            "speed_hs": 1768600000.0,
+            "relative_complexity_index": 2.4625465846180233e-05
+        },
+        "33600": {
+            "Hash-Mode": 33600,
+            "name": "RIPEMD-320",
+            "speed_hs": 16724700000.0,
+            "relative_complexity_index": 2.604088497584672e-06
+        },
+        "33650": {
+            "Hash-Mode": 33650,
+            "name": "HMAC-RIPEMD320 (key = $pass)",
+            "speed_hs": 3081600000.0,
+            "relative_complexity_index": 1.4133112310343442e-05
+        },
+        "33660": {
+            "Hash-Mode": 33660,
+            "name": "HMAC-RIPEMD320 (key = $salt)",
+            "speed_hs": 6329100000.0,
+            "relative_complexity_index": 6.881325764414271e-06
+        },
+        "33700": {
+            "Hash-Mode": 33700,
+            "name": "Microsoft Online Account (PBKDF2-HMAC-SHA256 + AES256)",
+            "speed_hs": 382200.0,
+            "relative_complexity_index": 0.11395237806267494
+        },
+        "33900": {
+            "Hash-Mode": 33900,
+            "name": "Citrix NetScaler (PBKDF2-HMAC-SHA256)",
+            "speed_hs": 1522400.0,
+            "relative_complexity_index": 0.028607855291352048
+        },
+        "34200": {
+            "Hash-Mode": 34200,
+            "name": "MurmurHash64A",
+            "speed_hs": 296100000000.0,
+            "relative_complexity_index": 1.4708746671919743e-07
+        },
+        "34201": {
+            "Hash-Mode": 34201,
+            "name": "MurmurHash64A (zero seed)",
+            "speed_hs": 295100000000.0,
+            "relative_complexity_index": 1.475858993410856e-07
+        },
+        "34211": {
+            "Hash-Mode": 34211,
+            "name": "MurmurHash64A truncated (zero seed)",
+            "speed_hs": 307800000000.0,
+            "relative_complexity_index": 1.4149642266261975e-07
+        },
+        "34400": {
+            "Hash-Mode": 34400,
+            "name": "sha224(sha224($pass))",
+            "speed_hs": 2771300000.0,
+            "relative_complexity_index": 1.5715584345092324e-05
+        },
+        "34500": {
+            "Hash-Mode": 34500,
+            "name": "sha224(sha1($pass))",
+            "speed_hs": 5003700000.0,
+            "relative_complexity_index": 8.70407876082786e-06
+        },
+        "34600": {
+            "Hash-Mode": 34600,
+            "name": "MD6 (256)",
+            "speed_hs": 15300800.0,
+            "relative_complexity_index": 0.0028464262584671626
+        },
+        "34700": {
+            "Hash-Mode": 34700,
+            "name": "Blockchain, My Wallet, Legacy Wallets",
+            "speed_hs": 1920700000.0,
+            "relative_complexity_index": 2.2675378193134984e-05
+        },
+        "34800": {
+            "Hash-Mode": 34800,
+            "name": "BLAKE2b-256",
+            "speed_hs": 5498500000.0,
+            "relative_complexity_index": 7.92081456680083e-06
+        },
+        "34810": {
+            "Hash-Mode": 34810,
+            "name": "BLAKE2b-256($pass.$salt)",
+            "speed_hs": 5374200000.0,
+            "relative_complexity_index": 8.104015275865126e-06
+        },
+        "34820": {
+            "Hash-Mode": 34820,
+            "name": "BLAKE2b-256($salt.$pass)",
+            "speed_hs": 5097600000.0,
+            "relative_complexity_index": 8.543745859925133e-06
+        },
+        "35000": {
+            "Hash-Mode": 35000,
+            "name": "SAP CODVN H (PWDSALTEDHASH) isSHA512",
+            "speed_hs": 125300.0,
+            "relative_complexity_index": 0.34758658336436044
+        },
+        "35100": {
+            "Hash-Mode": 35100,
+            "name": "sm3crypt $sm3$, SM3 (Unix)",
+            "speed_hs": 900500.0,
+            "relative_complexity_index": 0.04836490715775054
+        },
+        "35200": {
+            "Hash-Mode": 35200,
+            "name": "AS/400 SSHA1",
+            "speed_hs": 15952700000.0,
+            "relative_complexity_index": 2.7301083136744473e-06
+        }
+    }
+}

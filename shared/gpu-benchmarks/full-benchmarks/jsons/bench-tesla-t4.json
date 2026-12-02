@@ -1,0 +1,2818 @@
+{
+    "benchmarks": [
+        {
+            "Hash-Mode": 0,
+            "name": "MD5",
+            "speed": 20524.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10,
+            "name": "md5($pass.$salt)",
+            "speed": 19911.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 11,
+            "name": "Joomla < 2.5.18",
+            "speed": 18237.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 12,
+            "name": "PostgreSQL",
+            "speed": 18118.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 20,
+            "name": "md5($salt.$pass)",
+            "speed": 11118.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 21,
+            "name": "osCommerce, xt:Commerce",
+            "speed": 11255.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 22,
+            "name": "Juniper NetScreen/SSG (ScreenOS)",
+            "speed": 11102.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 23,
+            "name": "Skype",
+            "speed": 10996.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 24,
+            "name": "SolarWinds Serv-U",
+            "speed": 11204.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 30,
+            "name": "md5(utf16le($pass).$salt)",
+            "speed": 19203.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 40,
+            "name": "md5($salt.utf16le($pass))",
+            "speed": 11157.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 50,
+            "name": "HMAC-MD5 (key = $pass)",
+            "speed": 3439.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 60,
+            "name": "HMAC-MD5 (key = $salt)",
+            "speed": 7071.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 70,
+            "name": "md5(utf16le($pass))",
+            "speed": 19828.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 100,
+            "name": "SHA1",
+            "speed": 6848.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 101,
+            "name": "nsldap, SHA-1(Base64), Netscape LDAP SHA",
+            "speed": 6794.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 110,
+            "name": "sha1($pass.$salt)",
+            "speed": 6868.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 111,
+            "name": "nsldaps, SSHA-1(Base64), Netscape LDAP SSHA",
+            "speed": 6811.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 112,
+            "name": "Oracle S: Type (Oracle 11+)",
+            "speed": 6863.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 120,
+            "name": "sha1($salt.$pass)",
+            "speed": 5233.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 121,
+            "name": "SMF (Simple Machines Forum) > v1.1",
+            "speed": 5225.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 122,
+            "name": "macOS v10.4, macOS v10.5, macOS v10.6",
+            "speed": 5174.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 124,
+            "name": "Django (SHA-1)",
+            "speed": 5121.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 125,
+            "name": "ArubaOS",
+            "speed": 5140.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 130,
+            "name": "sha1(utf16le($pass).$salt)",
+            "speed": 6930.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 131,
+            "name": "MSSQL (2000)",
+            "speed": 6879.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 132,
+            "name": "MSSQL (2005)",
+            "speed": 6872.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 133,
+            "name": "PeopleSoft",
+            "speed": 6821.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 140,
+            "name": "sha1($salt.utf16le($pass))",
+            "speed": 5186.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 141,
+            "name": "Episerver 6.x < .NET 4",
+            "speed": 5130.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 150,
+            "name": "HMAC-SHA1 (key = $pass)",
+            "speed": 1538.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 160,
+            "name": "HMAC-SHA1 (key = $salt)",
+            "speed": 2877.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 170,
+            "name": "sha1(utf16le($pass))",
+            "speed": 6854.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 200,
+            "name": "MySQL323",
+            "speed": 51895.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 300,
+            "name": "MySQL4.1/MySQL5",
+            "speed": 2970.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 400,
+            "name": "phpass",
+            "speed": 5115.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 500,
+            "name": "md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)",
+            "speed": 6571.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 501,
+            "name": "Juniper IVE",
+            "speed": 6543.2,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 600,
+            "name": "BLAKE2b-512",
+            "speed": 1617.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 610,
+            "name": "BLAKE2b-512($pass.$salt)",
+            "speed": 1618.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 620,
+            "name": "BLAKE2b-512($salt.$pass)",
+            "speed": 1543.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 900,
+            "name": "MD4",
+            "speed": 33194.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1000,
+            "name": "NTLM",
+            "speed": 33014.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1100,
+            "name": "Domain Cached Credentials (DCC), MS Cache",
+            "speed": 10278.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1300,
+            "name": "SHA2-224",
+            "speed": 2891.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1400,
+            "name": "SHA2-256",
+            "speed": 2958.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1410,
+            "name": "sha256($pass.$salt)",
+            "speed": 2956.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1411,
+            "name": "SSHA-256(Base64), LDAP {SSHA256}",
+            "speed": 2952.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1420,
+            "name": "sha256($salt.$pass)",
+            "speed": 2651.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1421,
+            "name": "hMailServer",
+            "speed": 2649.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1430,
+            "name": "sha256(utf16le($pass).$salt)",
+            "speed": 2954.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1440,
+            "name": "sha256($salt.utf16le($pass))",
+            "speed": 2661.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1441,
+            "name": "Episerver 6.x >= .NET 4",
+            "speed": 2646.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1450,
+            "name": "HMAC-SHA256 (key = $pass)",
+            "speed": 575.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1460,
+            "name": "HMAC-SHA256 (key = $salt)",
+            "speed": 1253.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1470,
+            "name": "sha256(utf16le($pass))",
+            "speed": 2973.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1500,
+            "name": "descrypt, DES (Unix), Traditional DES",
+            "speed": 836.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1600,
+            "name": "Apache $apr1$ MD5, md5apr1, MD5 (APR)",
+            "speed": 6569.5,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 1700,
+            "name": "SHA2-512",
+            "speed": 975.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1710,
+            "name": "sha512($pass.$salt)",
+            "speed": 975.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1711,
+            "name": "SSHA-512(Base64), LDAP {SSHA512}",
+            "speed": 971.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1720,
+            "name": "sha512($salt.$pass)",
+            "speed": 938.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1722,
+            "name": "macOS v10.7",
+            "speed": 931.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1730,
+            "name": "sha512(utf16le($pass).$salt)",
+            "speed": 973.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1731,
+            "name": "MSSQL (2012, 2014)",
+            "speed": 970.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1740,
+            "name": "sha512($salt.utf16le($pass))",
+            "speed": 932.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1750,
+            "name": "HMAC-SHA512 (key = $pass)",
+            "speed": 207.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1760,
+            "name": "HMAC-SHA512 (key = $salt)",
+            "speed": 410.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1770,
+            "name": "sha512(utf16le($pass))",
+            "speed": 974.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 1800,
+            "name": "sha512crypt $6$, SHA512 (Unix)",
+            "speed": 109.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 2000,
+            "name": "STDOUT",
+            "speed": 35234.2,
+            "units": "GH/s"
+        },
+        {
+            "Hash-Mode": 2100,
+            "name": "Domain Cached Credentials 2 (DCC2), MS Cache 2",
+            "speed": 283.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 2400,
+            "name": "Cisco-PIX MD5",
+            "speed": 14237.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 2410,
+            "name": "Cisco-ASA MD5",
+            "speed": 14831.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 2600,
+            "name": "md5(md5($pass))",
+            "speed": 6306.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 2611,
+            "name": "vBulletin < v3.8.5",
+            "speed": 6238.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 2612,
+            "name": "PHPS",
+            "speed": 6200.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 2711,
+            "name": "vBulletin >= v3.8.5",
+            "speed": 4404.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 2811,
+            "name": "MyBB 1.2+, IPB2+ (Invision Power Board)",
+            "speed": 4559.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 3000,
+            "name": "LM",
+            "speed": 20142.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 3100,
+            "name": "Oracle H: Type (Oracle 7+)",
+            "speed": 352.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 3200,
+            "name": "bcrypt $2*$, Blowfish (Unix)",
+            "speed": 27097,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 3500,
+            "name": "md5(md5(md5($pass)))",
+            "speed": 3969.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 3710,
+            "name": "md5($salt.md5($pass))",
+            "speed": 5590.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 3711,
+            "name": "MediaWiki B type",
+            "speed": 5609.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 3800,
+            "name": "md5($salt.$pass.$salt)",
+            "speed": 11416.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 3910,
+            "name": "md5(md5($pass).md5($salt))",
+            "speed": 4367.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4010,
+            "name": "md5($salt.md5($salt.$pass))",
+            "speed": 4948.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4110,
+            "name": "md5($salt.md5($pass.$salt))",
+            "speed": 5659.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4300,
+            "name": "md5(strtoupper(md5($pass)))",
+            "speed": 6236.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4400,
+            "name": "md5(sha1($pass))",
+            "speed": 3659.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4410,
+            "name": "md5(sha1($pass).$salt)",
+            "speed": 2666.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4500,
+            "name": "sha1(sha1($pass))",
+            "speed": 2637.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4510,
+            "name": "sha1(sha1($pass).$salt)",
+            "speed": 2494.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4520,
+            "name": "sha1($salt.sha1($pass))",
+            "speed": 1616.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4521,
+            "name": "Redmine",
+            "speed": 1605.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4522,
+            "name": "PunBB",
+            "speed": 2417.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4700,
+            "name": "sha1(md5($pass))",
+            "speed": 3758.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4710,
+            "name": "sha1(md5($pass).$salt)",
+            "speed": 3465.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4711,
+            "name": "Huawei sha1(md5($pass).$salt)",
+            "speed": 3490.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4800,
+            "name": "iSCSI CHAP authentication, MD5(CHAP)",
+            "speed": 14259.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 4900,
+            "name": "sha1($salt.$pass.$salt)",
+            "speed": 5115.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 5000,
+            "name": "sha1(sha1($salt.$pass.$salt))",
+            "speed": 2439.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 5100,
+            "name": "Half MD5",
+            "speed": 13240.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 5200,
+            "name": "Password Safe v3",
+            "speed": 1127.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 5300,
+            "name": "IKE-PSK MD5",
+            "speed": 804.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 5400,
+            "name": "IKE-PSK SHA1",
+            "speed": 343.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 5500,
+            "name": "NetNTLMv1 / NetNTLMv1+ESS",
+            "speed": 21040.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 5600,
+            "name": "NetNTLMv2",
+            "speed": 1515.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 5700,
+            "name": "Cisco-IOS type 4 (SHA256)",
+            "speed": 2967.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 5800,
+            "name": "Samsung Android Password/PIN",
+            "speed": 3843.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6000,
+            "name": "RIPEMD-160",
+            "speed": 4680.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 6100,
+            "name": "Whirlpool",
+            "speed": 275.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 6211,
+            "name": "TrueCrypt RIPEMD160 + XTS 512 bit (legacy)",
+            "speed": 250.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6212,
+            "name": "TrueCrypt RIPEMD160 + XTS 1024 bit (legacy)",
+            "speed": 149.2,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6213,
+            "name": "TrueCrypt RIPEMD160 + XTS 1536 bit (legacy)",
+            "speed": 98276,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 6221,
+            "name": "TrueCrypt SHA512 + XTS 512 bit (legacy)",
+            "speed": 346.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6222,
+            "name": "TrueCrypt SHA512 + XTS 1024 bit (legacy)",
+            "speed": 175.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6223,
+            "name": "TrueCrypt SHA512 + XTS 1536 bit (legacy)",
+            "speed": 113.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6231,
+            "name": "TrueCrypt Whirlpool + XTS 512 bit (legacy)",
+            "speed": 32363,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 6232,
+            "name": "TrueCrypt Whirlpool + XTS 1024 bit (legacy)",
+            "speed": 16872,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 6233,
+            "name": "TrueCrypt Whirlpool + XTS 1536 bit (legacy)",
+            "speed": 11263,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 6241,
+            "name": "TrueCrypt RIPEMD160 + XTS 512 bit + boot-mode (legacy)",
+            "speed": 471.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6242,
+            "name": "TrueCrypt RIPEMD160 + XTS 1024 bit + boot-mode (legacy)",
+            "speed": 247.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6243,
+            "name": "TrueCrypt RIPEMD160 + XTS 1536 bit + boot-mode (legacy)",
+            "speed": 159.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6300,
+            "name": "AIX {smd5}",
+            "speed": 6457.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6400,
+            "name": "AIX {ssha256}",
+            "speed": 9217.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6500,
+            "name": "AIX {ssha512}",
+            "speed": 4457.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6600,
+            "name": "1Password, agilekeychain",
+            "speed": 2310.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6700,
+            "name": "AIX {ssha1}",
+            "speed": 14036.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6800,
+            "name": "LastPass + LastPass sniffed",
+            "speed": 2068.5,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 6900,
+            "name": "GOST R 34.11-94",
+            "speed": 199.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 7000,
+            "name": "FortiGate (FortiOS)",
+            "speed": 6131.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 7100,
+            "name": "macOS v10.8+ (PBKDF2-SHA512)",
+            "speed": 366.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 7200,
+            "name": "GRUB 2",
+            "speed": 365.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 7300,
+            "name": "IPMI2 RAKP HMAC-SHA1",
+            "speed": 914.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 7400,
+            "name": "sha256crypt $5$, SHA256 (Unix)",
+            "speed": 264.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 7401,
+            "name": "MySQL $A$ (sha256crypt)",
+            "speed": 246.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 7500,
+            "name": "Kerberos 5, etype 23, AS-REQ Pre-Auth",
+            "speed": 422.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 7700,
+            "name": "SAP CODVN B (BCODE)",
+            "speed": 1790.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 7701,
+            "name": "SAP CODVN B (BCODE) from RFC_READ_TABLE",
+            "speed": 1790.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 7800,
+            "name": "SAP CODVN F/G (PASSCODE)",
+            "speed": 942.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 7801,
+            "name": "SAP CODVN F/G (PASSCODE) from RFC_READ_TABLE",
+            "speed": 941.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 7900,
+            "name": "Drupal7",
+            "speed": 52630,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 8000,
+            "name": "Sybase ASE",
+            "speed": 330.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 8100,
+            "name": "Citrix NetScaler (SHA1)",
+            "speed": 5934.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 8200,
+            "name": "1Password, cloudkeychain",
+            "speed": 10663,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 8300,
+            "name": "DNSSEC (NSEC3)",
+            "speed": 2539.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 8400,
+            "name": "WBB3 (Woltlab Burning Board)",
+            "speed": 1087.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 8500,
+            "name": "RACF",
+            "speed": 1996.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 8600,
+            "name": "Lotus Notes/Domino 5",
+            "speed": 176.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 8700,
+            "name": "Lotus Notes/Domino 6",
+            "speed": 58072.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 8800,
+            "name": "Android FDE <= 4.3",
+            "speed": 648.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 8900,
+            "name": "scrypt",
+            "speed": 1116,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 9000,
+            "name": "Password Safe v2",
+            "speed": 571.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 9100,
+            "name": "Lotus Notes/Domino 8",
+            "speed": 547.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 9200,
+            "name": "Cisco-IOS $8$ (PBKDF2-SHA256)",
+            "speed": 58040,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 9300,
+            "name": "Cisco-IOS $9$ (scrypt)",
+            "speed": 10101,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 9400,
+            "name": "MS Office 2007",
+            "speed": 119.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 9500,
+            "name": "MS Office 2010",
+            "speed": 59712,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 9600,
+            "name": "MS Office 2013",
+            "speed": 9039,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 9700,
+            "name": "MS Office <= 2003 $0/$1, MD5 + RC4",
+            "speed": 398.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 9710,
+            "name": "MS Office <= 2003 $0/$1, MD5 + RC4, collider #1",
+            "speed": 466.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 9720,
+            "name": "MS Office <= 2003 $0/$1, MD5 + RC4, collider #2",
+            "speed": 1752.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 9800,
+            "name": "MS Office <= 2003 $3/$4, SHA1 + RC4",
+            "speed": 419.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 9810,
+            "name": "MS Office <= 2003 $3, SHA1 + RC4, collider #1",
+            "speed": 457.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 9820,
+            "name": "MS Office <= 2003 $3, SHA1 + RC4, collider #2",
+            "speed": 2830.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 9900,
+            "name": "Radmin2",
+            "speed": 7423.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10000,
+            "name": "Django (PBKDF2-SHA256)",
+            "speed": 114.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 10100,
+            "name": "SipHash",
+            "speed": 23481.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10200,
+            "name": "CRAM-MD5",
+            "speed": 3428.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10300,
+            "name": "SAP CODVN H (PWDSALTEDHASH) iSSHA-1",
+            "speed": 3793.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 10400,
+            "name": "PDF 1.1 - 1.3 (Acrobat 2 - 4)",
+            "speed": 545.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10410,
+            "name": "PDF 1.1 - 1.3 (Acrobat 2 - 4), collider #1",
+            "speed": 532.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10420,
+            "name": "PDF 1.1 - 1.3 (Acrobat 2 - 4), collider #2",
+            "speed": 7282.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10500,
+            "name": "PDF 1.4 - 1.6 (Acrobat 5 - 8)",
+            "speed": 11643.5,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 10600,
+            "name": "PDF 1.7 Level 3 (Acrobat 9)",
+            "speed": 2991.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10700,
+            "name": "PDF 1.7 Level 8 (Acrobat 10 - 11)",
+            "speed": 37342,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 10800,
+            "name": "SHA2-384",
+            "speed": 968.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10810,
+            "name": "sha384($pass.$salt)",
+            "speed": 963.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10820,
+            "name": "sha384($salt.$pass)",
+            "speed": 924.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10830,
+            "name": "sha384(utf16le($pass).$salt)",
+            "speed": 968.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10840,
+            "name": "sha384($salt.utf16le($pass))",
+            "speed": 923.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10870,
+            "name": "sha384(utf16le($pass))",
+            "speed": 965.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 10900,
+            "name": "PBKDF2-HMAC-SHA256",
+            "speed": 1079.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 10901,
+            "name": "RedHat 389-DS LDAP (PBKDF2-HMAC-SHA256)",
+            "speed": 140.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 11000,
+            "name": "PrestaShop",
+            "speed": 7698.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 11100,
+            "name": "PostgreSQL CRAM (MD5)",
+            "speed": 6266.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 11200,
+            "name": "MySQL CRAM (SHA1)",
+            "speed": 1814.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 11300,
+            "name": "Bitcoin/Litecoin wallet.dat",
+            "speed": 4467,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 11400,
+            "name": "SIP digest authentication (MD5)",
+            "speed": 2800.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 11500,
+            "name": "CRC32",
+            "speed": 7447.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 11600,
+            "name": "7-Zip",
+            "speed": 286.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 11700,
+            "name": "GOST R 34.11-2012 (Streebog) 256-bit, big-endian",
+            "speed": 42418.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 11750,
+            "name": "HMAC-Streebog-256 (key = $pass), big-endian",
+            "speed": 15205.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 11760,
+            "name": "HMAC-Streebog-256 (key = $salt), big-endian",
+            "speed": 20940.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 11800,
+            "name": "GOST R 34.11-2012 (Streebog) 512-bit, big-endian",
+            "speed": 42278.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 11850,
+            "name": "HMAC-Streebog-512 (key = $pass), big-endian",
+            "speed": 13377.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 11860,
+            "name": "HMAC-Streebog-512 (key = $salt), big-endian",
+            "speed": 17458.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 11900,
+            "name": "PBKDF2-HMAC-MD5",
+            "speed": 4968.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 12000,
+            "name": "PBKDF2-HMAC-SHA1",
+            "speed": 2188.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 12001,
+            "name": "Atlassian (PBKDF2-HMAC-SHA1)",
+            "speed": 279.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 12100,
+            "name": "PBKDF2-HMAC-SHA512",
+            "speed": 405.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 12200,
+            "name": "eCryptfs",
+            "speed": 13758,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 12300,
+            "name": "Oracle T: Type (Oracle 12+)",
+            "speed": 102.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 12400,
+            "name": "BSDi Crypt, Extended DES",
+            "speed": 1476.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 12500,
+            "name": "RAR3-hp",
+            "speed": 34245,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 12600,
+            "name": "ColdFusion 10+",
+            "speed": 1684.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 12700,
+            "name": "Blockchain, My Wallet",
+            "speed": 15820.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 12800,
+            "name": "MS-AzureSync PBKDF2-HMAC-SHA256",
+            "speed": 6600.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 12900,
+            "name": "Android FDE (Samsung DEK)",
+            "speed": 289.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 13000,
+            "name": "RAR5",
+            "speed": 36268,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13100,
+            "name": "Kerberos 5, etype 23, TGS-REP",
+            "speed": 413.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 13200,
+            "name": "AxCrypt 1",
+            "speed": 91857,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13300,
+            "name": "AxCrypt 1 in-memory SHA1",
+            "speed": 6386.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 13400,
+            "name": "KeePass 1 (AES/Twofish) and KeePass 2 (AES)",
+            "speed": 28058,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13500,
+            "name": "PeopleSoft PS_TOKEN",
+            "speed": 5028.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 13600,
+            "name": "WinZip",
+            "speed": 2138.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 13711,
+            "name": "VeraCrypt RIPEMD160 + XTS 512 bit (legacy)",
+            "speed": 820,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13712,
+            "name": "VeraCrypt RIPEMD160 + XTS 1024 bit (legacy)",
+            "speed": 456,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13713,
+            "name": "VeraCrypt RIPEMD160 + XTS 1536 bit (legacy)",
+            "speed": 324,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13721,
+            "name": "VeraCrypt SHA512 + XTS 512 bit (legacy)",
+            "speed": 812,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13722,
+            "name": "VeraCrypt SHA512 + XTS 1024 bit (legacy)",
+            "speed": 406,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13723,
+            "name": "VeraCrypt SHA512 + XTS 1536 bit (legacy)",
+            "speed": 247,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13731,
+            "name": "VeraCrypt Whirlpool + XTS 512 bit (legacy)",
+            "speed": 62,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13732,
+            "name": "VeraCrypt Whirlpool + XTS 1024 bit (legacy)",
+            "speed": 31,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13733,
+            "name": "VeraCrypt Whirlpool + XTS 1536 bit (legacy)",
+            "speed": 21,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13741,
+            "name": "VeraCrypt RIPEMD160 + XTS 512 bit + boot-mode (legacy)",
+            "speed": 1601,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13742,
+            "name": "VeraCrypt RIPEMD160 + XTS 1024 bit + boot-mode (legacy)",
+            "speed": 913,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13743,
+            "name": "VeraCrypt RIPEMD160 + XTS 1536 bit + boot-mode (legacy)",
+            "speed": 637,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13751,
+            "name": "VeraCrypt SHA256 + XTS 512 bit (legacy)",
+            "speed": 1133,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13752,
+            "name": "VeraCrypt SHA256 + XTS 1024 bit (legacy)",
+            "speed": 569,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13753,
+            "name": "VeraCrypt SHA256 + XTS 1536 bit (legacy)",
+            "speed": 379,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13761,
+            "name": "VeraCrypt SHA256 + XTS 512 bit + boot-mode (legacy)",
+            "speed": 2842,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13762,
+            "name": "VeraCrypt SHA256 + XTS 1024 bit + boot-mode (legacy)",
+            "speed": 1408,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13763,
+            "name": "VeraCrypt SHA256 + XTS 1536 bit + boot-mode (legacy)",
+            "speed": 857,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13771,
+            "name": "VeraCrypt Streebog-512 + XTS 512 bit (legacy)",
+            "speed": 24,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13772,
+            "name": "VeraCrypt Streebog-512 + XTS 1024 bit (legacy)",
+            "speed": 12,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13773,
+            "name": "VeraCrypt Streebog-512 + XTS 1536 bit (legacy)",
+            "speed": 8,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13781,
+            "name": "VeraCrypt Streebog-512 + XTS 512 bit + boot-mode (legacy)",
+            "speed": 61,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13782,
+            "name": "VeraCrypt Streebog-512 + XTS 1024 bit + boot-mode (legacy)",
+            "speed": 31,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13783,
+            "name": "VeraCrypt Streebog-512 + XTS 1536 bit + boot-mode (legacy)",
+            "speed": 20,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 13800,
+            "name": "Windows Phone 8+ PIN/password",
+            "speed": 761.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 13900,
+            "name": "OpenCart",
+            "speed": 1661.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 14000,
+            "name": "DES (PT = $salt, key = $pass)",
+            "speed": 20014.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 14100,
+            "name": "3DES (PT = $salt, key = $pass)",
+            "speed": 2041.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 14400,
+            "name": "sha1(CX)",
+            "speed": 320.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 14500,
+            "name": "Linux Kernel Crypto API (2.4)",
+            "speed": 664.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 14600,
+            "name": "LUKS v1 (legacy)",
+            "speed": 8682,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 14700,
+            "name": "iTunes backup < 10.0",
+            "speed": 139.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 14800,
+            "name": "iTunes backup >= 10.0",
+            "speed": 116,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 14900,
+            "name": "Skip32 (PT = $salt, key = $pass)",
+            "speed": 4161.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 15000,
+            "name": "FileZilla Server >= 0.9.55",
+            "speed": 875.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 15100,
+            "name": "Juniper/NetBSD sha1crypt",
+            "speed": 140.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 15200,
+            "name": "Blockchain, My Wallet, V2",
+            "speed": 274.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 15300,
+            "name": "DPAPI masterkey file v1 (context 1 and 2)",
+            "speed": 61292,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 15310,
+            "name": "DPAPI masterkey file v1 (context 3)",
+            "speed": 51486,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 15400,
+            "name": "ChaCha20",
+            "speed": 3477.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 15500,
+            "name": "JKS Java Key Store Private Keys (SHA1)",
+            "speed": 6625.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 15600,
+            "name": "Ethereum Wallet, PBKDF2-HMAC-SHA256",
+            "speed": 1086.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 15700,
+            "name": "Ethereum Wallet, SCRYPT",
+            "speed": 0,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 15900,
+            "name": "DPAPI masterkey file v2 (context 1 and 2)",
+            "speed": 34415,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 15910,
+            "name": "DPAPI masterkey file v2 (context 3)",
+            "speed": 51589,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 16000,
+            "name": "Tripcode",
+            "speed": 137.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 16100,
+            "name": "TACACS+",
+            "speed": 13831.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 16200,
+            "name": "Apple Secure Notes",
+            "speed": 60686,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 16300,
+            "name": "Ethereum Pre-Sale Wallet, PBKDF2-HMAC-SHA256",
+            "speed": 568.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 16400,
+            "name": "CRAM-MD5 Dovecot",
+            "speed": 19179.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 16500,
+            "name": "JWT (JSON Web Token)",
+            "speed": 563.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 16600,
+            "name": "Electrum Wallet (Salt-Type 1-3)",
+            "speed": 387.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 16700,
+            "name": "FileVault 2",
+            "speed": 58559,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 16900,
+            "name": "Ansible Vault",
+            "speed": 118.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 17010,
+            "name": "GPG (AES-128/AES-256 (SHA-1($pass)))",
+            "speed": 2359.2,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 17200,
+            "name": "PKZIP (Compressed)",
+            "speed": 1947.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17210,
+            "name": "PKZIP (Uncompressed)",
+            "speed": 1303.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17220,
+            "name": "PKZIP (Compressed Multi-File)",
+            "speed": 5371.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17225,
+            "name": "PKZIP (Mixed Multi-File)",
+            "speed": 6063.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17230,
+            "name": "PKZIP (Mixed Multi-File Checksum-Only)",
+            "speed": 5759.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17300,
+            "name": "SHA3-224",
+            "speed": 661.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17400,
+            "name": "SHA3-256",
+            "speed": 660.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17500,
+            "name": "SHA3-384",
+            "speed": 659.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17600,
+            "name": "SHA3-512",
+            "speed": 656.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17700,
+            "name": "Keccak-224",
+            "speed": 660.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17800,
+            "name": "Keccak-256",
+            "speed": 654.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 17900,
+            "name": "Keccak-384",
+            "speed": 656.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 18000,
+            "name": "Keccak-512",
+            "speed": 650.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 18100,
+            "name": "TOTP (HMAC-SHA1)",
+            "speed": 1382.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 18200,
+            "name": "Kerberos 5, etype 23, AS-REP",
+            "speed": 409.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 18300,
+            "name": "Apple File System (APFS)",
+            "speed": 60591,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 18400,
+            "name": "Open Document Format (ODF) 1.2 (SHA-256, AES)",
+            "speed": 14115,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 18500,
+            "name": "sha1(md5(md5($pass)))",
+            "speed": 2463.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 18600,
+            "name": "Open Document Format (ODF) 1.1 (SHA-1, Blowfish)",
+            "speed": 664.2,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 18700,
+            "name": "Java Object hashCode()",
+            "speed": 102.8,
+            "units": "GH/s"
+        },
+        {
+            "Hash-Mode": 18800,
+            "name": "Blockchain, My Wallet, Second Password (SHA256)",
+            "speed": 245.5,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 18900,
+            "name": "Android Backup",
+            "speed": 139.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 19000,
+            "name": "QNX /etc/shadow (MD5)",
+            "speed": 11895.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 19100,
+            "name": "QNX /etc/shadow (SHA256)",
+            "speed": 7830.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 19200,
+            "name": "QNX /etc/shadow (SHA512)",
+            "speed": 5578.2,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 19300,
+            "name": "sha1($salt1.$pass.$salt2)",
+            "speed": 716.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 19500,
+            "name": "Ruby on Rails Restful-Authentication",
+            "speed": 90038.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 19600,
+            "name": "Kerberos 5, etype 17, TGS-REP",
+            "speed": 664.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 19700,
+            "name": "Kerberos 5, etype 18, TGS-REP",
+            "speed": 329.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 19800,
+            "name": "Kerberos 5, etype 17, Pre-Auth",
+            "speed": 658.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 19900,
+            "name": "Kerberos 5, etype 18, Pre-Auth",
+            "speed": 334.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 20011,
+            "name": "DiskCryptor SHA512 + XTS 512 bit",
+            "speed": 347.5,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 20012,
+            "name": "DiskCryptor SHA512 + XTS 1024 bit",
+            "speed": 174.5,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 20013,
+            "name": "DiskCryptor SHA512 + XTS 1536 bit",
+            "speed": 113.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 20200,
+            "name": "Python passlib pbkdf2-sha512",
+            "speed": 17181,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 20300,
+            "name": "Python passlib pbkdf2-sha256",
+            "speed": 40131,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 20400,
+            "name": "Python passlib pbkdf2-sha1",
+            "speed": 21572,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 20500,
+            "name": "PKZIP Master Key",
+            "speed": 68933.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 20510,
+            "name": "PKZIP Master Key (6 byte optimization)",
+            "speed": 13062.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 20600,
+            "name": "Oracle Transportation Management (SHA256)",
+            "speed": 2167.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 20710,
+            "name": "sha256(sha256($pass).$salt)",
+            "speed": 761.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 20711,
+            "name": "AuthMe sha256",
+            "speed": 759.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 20720,
+            "name": "sha256($salt.sha256($pass))",
+            "speed": 698.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 20800,
+            "name": "sha256(md5($pass))",
+            "speed": 2243.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 20900,
+            "name": "md5(sha1($pass).md5($pass).sha1($pass))",
+            "speed": 2107.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 21000,
+            "name": "BitShares v0.x - sha512(sha512_bin(pass))",
+            "speed": 456.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 21100,
+            "name": "sha1(md5($pass.$salt))",
+            "speed": 3801.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 21200,
+            "name": "md5(sha1($salt).md5($pass))",
+            "speed": 4598.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 21300,
+            "name": "md5($salt.sha1($salt.$pass))",
+            "speed": 2640.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 21400,
+            "name": "sha256(sha256_bin($pass))",
+            "speed": 1328.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 21420,
+            "name": "sha256($salt.sha256_bin($pass))",
+            "speed": 727.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 21500,
+            "name": "SolarWinds Orion",
+            "speed": 44347,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 21501,
+            "name": "SolarWinds Orion v2",
+            "speed": 44205,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 21600,
+            "name": "Web2py pbkdf2-sha512",
+            "speed": 400.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 21700,
+            "name": "Electrum Wallet (Salt-Type 4)",
+            "speed": 282.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 21800,
+            "name": "Electrum Wallet (Salt-Type 5)",
+            "speed": 273.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 22000,
+            "name": "WPA-PBKDF2-PMKID+EAPOL",
+            "speed": 330.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 22001,
+            "name": "WPA-PMK-PMKID+EAPOL",
+            "speed": 20992.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 22100,
+            "name": "BitLocker",
+            "speed": 1194,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 22200,
+            "name": "Citrix NetScaler (SHA512)",
+            "speed": 973.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 22300,
+            "name": "sha256($salt.$pass.$salt)",
+            "speed": 2644.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 22301,
+            "name": "Telegram Mobile App Passcode (SHA256)",
+            "speed": 2643.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 22400,
+            "name": "AES Crypt (SHA256)",
+            "speed": 247.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 22500,
+            "name": "MultiBit Classic .key (MD5)",
+            "speed": 433.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 22600,
+            "name": "Telegram Desktop < v2.1.14 (PBKDF2-HMAC-SHA1)",
+            "speed": 99048,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 22700,
+            "name": "MultiBit HD (scrypt)",
+            "speed": 1201,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 22911,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($0$)",
+            "speed": 440.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 22921,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($6$)",
+            "speed": 1449.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 22931,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($1, $3$)",
+            "speed": 604.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 22941,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($4$)",
+            "speed": 488.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 22951,
+            "name": "RSA/DSA/EC/OpenSSH Private Keys ($5$)",
+            "speed": 409.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 23001,
+            "name": "SecureZIP AES-128",
+            "speed": 567.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 23002,
+            "name": "SecureZIP AES-192",
+            "speed": 410.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 23003,
+            "name": "SecureZIP AES-256",
+            "speed": 360.3,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 23100,
+            "name": "Apple Keychain",
+            "speed": 1201.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 23200,
+            "name": "XMPP SCRAM PBKDF2-SHA1",
+            "speed": 659.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 23300,
+            "name": "Apple iWork",
+            "speed": 672.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 23400,
+            "name": "Bitwarden",
+            "speed": 12230,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 23500,
+            "name": "AxCrypt 2 AES-128",
+            "speed": 41875,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 23600,
+            "name": "AxCrypt 2 AES-256",
+            "speed": 21356,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 23700,
+            "name": "RAR3-p (Uncompressed)",
+            "speed": 33868,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 23800,
+            "name": "RAR3-p (Compressed)",
+            "speed": 31931,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 23900,
+            "name": "BestCrypt v3 Volume Encryption",
+            "speed": 1348.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 24100,
+            "name": "MongoDB ServerKey SCRAM-SHA-1",
+            "speed": 278.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 24200,
+            "name": "MongoDB ServerKey SCRAM-SHA-256",
+            "speed": 80903,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 24300,
+            "name": "sha1($salt.sha1($pass.$salt))",
+            "speed": 2477.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 24410,
+            "name": "PKCS#8 Private Keys (PBKDF2-HMAC-SHA1 + 3DES/AES)",
+            "speed": 646.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 24420,
+            "name": "PKCS#8 Private Keys (PBKDF2-HMAC-SHA256 + 3DES/AES)",
+            "speed": 551.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 24500,
+            "name": "Telegram Desktop >= v2.1.14 (PBKDF2-HMAC-SHA512)",
+            "speed": 1220,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 24600,
+            "name": "SQLCipher",
+            "speed": 22137,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 24700,
+            "name": "Stuffit5",
+            "speed": 7293.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 24800,
+            "name": "Umbraco HMAC-SHA1",
+            "speed": 1428.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 24900,
+            "name": "Dahua Authentication MD5",
+            "speed": 11216.9,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 25000,
+            "name": "SNMPv3 HMAC-MD5-96/HMAC-SHA1-96",
+            "speed": 110.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 25100,
+            "name": "SNMPv3 HMAC-MD5-96",
+            "speed": 228.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 25200,
+            "name": "SNMPv3 HMAC-SHA1-96",
+            "speed": 211.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 25300,
+            "name": "MS Office 2016 - SheetProtection",
+            "speed": 9351,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 25400,
+            "name": "PDF 1.4 - 1.6 (Acrobat 5 - 8) - user and owner pass",
+            "speed": 11680.3,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 25500,
+            "name": "Stargazer Stellar Wallet XLM",
+            "speed": 281.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 25600,
+            "name": "bcrypt(md5($pass)) / bcryptmd5",
+            "speed": 26996,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 25700,
+            "name": "MurmurHash",
+            "speed": 103.8,
+            "units": "GH/s"
+        },
+        {
+            "Hash-Mode": 25800,
+            "name": "bcrypt(sha1($pass)) / bcryptsha1",
+            "speed": 26959,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 25900,
+            "name": "KNX IP Secure - Device Authentication Code",
+            "speed": 18188,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 26000,
+            "name": "Mozilla key3.db",
+            "speed": 91157.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 26100,
+            "name": "Mozilla key4.db",
+            "speed": 117.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 26200,
+            "name": "OpenEdge Progress Encode",
+            "speed": 45507.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 26300,
+            "name": "FortiGate256 (FortiOS256)",
+            "speed": 2089.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 26401,
+            "name": "AES-128-ECB NOKDF (PT = $salt, key = $pass)",
+            "speed": 1800.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 26402,
+            "name": "AES-192-ECB NOKDF (PT = $salt, key = $pass)",
+            "speed": 1544.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 26403,
+            "name": "AES-256-ECB NOKDF (PT = $salt, key = $pass)",
+            "speed": 1273.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 26500,
+            "name": "iPhone passcode (UID key + System Keybag)",
+            "speed": 19250,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 26600,
+            "name": "MetaMask Wallet",
+            "speed": 115.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 26700,
+            "name": "SNMPv3 HMAC-SHA224-128",
+            "speed": 119.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 26800,
+            "name": "SNMPv3 HMAC-SHA256-192",
+            "speed": 119.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 26900,
+            "name": "SNMPv3 HMAC-SHA384-256",
+            "speed": 65450,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 27000,
+            "name": "NetNTLMv1 / NetNTLMv1+ESS (NT)",
+            "speed": 18191.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 27100,
+            "name": "NetNTLMv2 (NT)",
+            "speed": 18042.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 27200,
+            "name": "Ruby on Rails Restful Auth (one round, no sitekey)",
+            "speed": 6269.5,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 27300,
+            "name": "SNMPv3 HMAC-SHA512-384",
+            "speed": 65492,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 27400,
+            "name": "VMware VMX (PBKDF2-HMAC-SHA1 + AES-256-CBC)",
+            "speed": 140.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 27500,
+            "name": "VirtualBox (PBKDF2-HMAC-SHA256 & AES-128-XTS)",
+            "speed": 4119,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 27600,
+            "name": "VirtualBox (PBKDF2-HMAC-SHA256 & AES-256-XTS)",
+            "speed": 3202,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 27700,
+            "name": "MultiBit Classic .wallet (scrypt)",
+            "speed": 1204,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 27800,
+            "name": "MurmurHash3",
+            "speed": 87685.1,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 27900,
+            "name": "CRC32C",
+            "speed": 7516.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 28000,
+            "name": "CRC64Jones",
+            "speed": 27261.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 28100,
+            "name": "Windows Hello PIN/Password",
+            "speed": 116.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 28200,
+            "name": "Exodus Desktop Wallet (scrypt)",
+            "speed": 1165,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 28300,
+            "name": "Teamspeak 3 (channel hash)",
+            "speed": 1007.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 28400,
+            "name": "bcrypt(sha512($pass)) / bcryptsha512",
+            "speed": 247,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 28501,
+            "name": "Bitcoin WIF private key (P2PKH), compressed",
+            "speed": 51024.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 28502,
+            "name": "Bitcoin WIF private key (P2PKH), uncompressed",
+            "speed": 62560.8,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 28503,
+            "name": "Bitcoin WIF private key (P2WPKH, Bech32), compressed",
+            "speed": 50917.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 28504,
+            "name": "Bitcoin WIF private key (P2WPKH, Bech32), uncompressed",
+            "speed": 62501.0,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 28505,
+            "name": "Bitcoin WIF private key (P2SH(P2WPKH)), compressed",
+            "speed": 50696.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 28506,
+            "name": "Bitcoin WIF private key (P2SH(P2WPKH)), uncompressed",
+            "speed": 61451.6,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 28600,
+            "name": "PostgreSQL SCRAM-SHA-256",
+            "speed": 288.4,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 28700,
+            "name": "Amazon AWS4-HMAC-SHA256",
+            "speed": 61862.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 28800,
+            "name": "Kerberos 5, etype 17, DB",
+            "speed": 668.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 28900,
+            "name": "Kerberos 5, etype 18, DB",
+            "speed": 330.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29000,
+            "name": "sha1($salt.sha1(utf16le($username).':'.utf16le($pass)))",
+            "speed": 2176.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 29100,
+            "name": "Flask Session Cookie ($salt.$salt.$pass)",
+            "speed": 380.7,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 29200,
+            "name": "Radmin3",
+            "speed": 738.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29311,
+            "name": "TrueCrypt RIPEMD160 + XTS 512 bit",
+            "speed": 252.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29312,
+            "name": "TrueCrypt RIPEMD160 + XTS 1024 bit",
+            "speed": 130.0,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29313,
+            "name": "TrueCrypt RIPEMD160 + XTS 1536 bit",
+            "speed": 95789,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29321,
+            "name": "TrueCrypt SHA512 + XTS 512 bit",
+            "speed": 342.6,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29322,
+            "name": "TrueCrypt SHA512 + XTS 1024 bit",
+            "speed": 152.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29323,
+            "name": "TrueCrypt SHA512 + XTS 1536 bit",
+            "speed": 100.1,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29331,
+            "name": "TrueCrypt Whirlpool + XTS 512 bit",
+            "speed": 30358,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29332,
+            "name": "TrueCrypt Whirlpool + XTS 1024 bit",
+            "speed": 15256,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29333,
+            "name": "TrueCrypt Whirlpool + XTS 1536 bit",
+            "speed": 10172,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29341,
+            "name": "TrueCrypt RIPEMD160 + XTS 512 bit + boot-mode",
+            "speed": 454.2,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29342,
+            "name": "TrueCrypt RIPEMD160 + XTS 1024 bit + boot-mode",
+            "speed": 227.7,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29343,
+            "name": "TrueCrypt RIPEMD160 + XTS 1536 bit + boot-mode",
+            "speed": 167.8,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29411,
+            "name": "VeraCrypt RIPEMD160 + XTS 512 bit",
+            "speed": 805,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29412,
+            "name": "VeraCrypt RIPEMD160 + XTS 1024 bit",
+            "speed": 457,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29413,
+            "name": "VeraCrypt RIPEMD160 + XTS 1536 bit",
+            "speed": 320,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29421,
+            "name": "VeraCrypt SHA512 + XTS 512 bit",
+            "speed": 798,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29422,
+            "name": "VeraCrypt SHA512 + XTS 1024 bit",
+            "speed": 400,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29423,
+            "name": "VeraCrypt SHA512 + XTS 1536 bit",
+            "speed": 243,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29431,
+            "name": "VeraCrypt Whirlpool + XTS 512 bit",
+            "speed": 62,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29432,
+            "name": "VeraCrypt Whirlpool + XTS 1024 bit",
+            "speed": 31,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29433,
+            "name": "VeraCrypt Whirlpool + XTS 1536 bit",
+            "speed": 21,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29441,
+            "name": "VeraCrypt RIPEMD160 + XTS 512 bit + boot-mode",
+            "speed": 1628,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29442,
+            "name": "VeraCrypt RIPEMD160 + XTS 1024 bit + boot-mode",
+            "speed": 918,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29443,
+            "name": "VeraCrypt RIPEMD160 + XTS 1536 bit + boot-mode",
+            "speed": 628,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29451,
+            "name": "VeraCrypt SHA256 + XTS 512 bit",
+            "speed": 1121,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29452,
+            "name": "VeraCrypt SHA256 + XTS 1024 bit",
+            "speed": 560,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29453,
+            "name": "VeraCrypt SHA256 + XTS 1536 bit",
+            "speed": 376,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29461,
+            "name": "VeraCrypt SHA256 + XTS 512 bit + boot-mode",
+            "speed": 2794,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29462,
+            "name": "VeraCrypt SHA256 + XTS 1024 bit + boot-mode",
+            "speed": 1384,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29463,
+            "name": "VeraCrypt SHA256 + XTS 1536 bit + boot-mode",
+            "speed": 852,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29471,
+            "name": "VeraCrypt Streebog-512 + XTS 512 bit",
+            "speed": 24,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29472,
+            "name": "VeraCrypt Streebog-512 + XTS 1024 bit",
+            "speed": 12,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29473,
+            "name": "VeraCrypt Streebog-512 + XTS 1536 bit",
+            "speed": 8,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29481,
+            "name": "VeraCrypt Streebog-512 + XTS 512 bit + boot-mode",
+            "speed": 61,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29482,
+            "name": "VeraCrypt Streebog-512 + XTS 1024 bit + boot-mode",
+            "speed": 31,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29483,
+            "name": "VeraCrypt Streebog-512 + XTS 1536 bit + boot-mode",
+            "speed": 20,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29511,
+            "name": "LUKS v1 SHA-1 + AES",
+            "speed": 18558,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29512,
+            "name": "LUKS v1 SHA-1 + Serpent",
+            "speed": 9257,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29513,
+            "name": "LUKS v1 SHA-1 + Twofish",
+            "speed": 9389,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29521,
+            "name": "LUKS v1 SHA-256 + AES",
+            "speed": 12587,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29522,
+            "name": "LUKS v1 SHA-256 + Serpent",
+            "speed": 6275,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29523,
+            "name": "LUKS v1 SHA-256 + Twofish",
+            "speed": 12543,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29531,
+            "name": "LUKS v1 SHA-512 + AES",
+            "speed": 6036,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29532,
+            "name": "LUKS v1 SHA-512 + Serpent",
+            "speed": 6035,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29533,
+            "name": "LUKS v1 SHA-512 + Twofish",
+            "speed": 6008,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29541,
+            "name": "LUKS v1 RIPEMD-160 + AES",
+            "speed": 10309,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29542,
+            "name": "LUKS v1 RIPEMD-160 + Serpent",
+            "speed": 10124,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29543,
+            "name": "LUKS v1 RIPEMD-160 + Twofish",
+            "speed": 20725,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 29600,
+            "name": "Terra Station Wallet (AES256-CBC(PBKDF2($pass)))",
+            "speed": 7765.9,
+            "units": "kH/s"
+        },
+        {
+            "Hash-Mode": 29700,
+            "name": "KeePass 1 (AES/Twofish) and KeePass 2 (AES) - keyfile only mode",
+            "speed": 11542,
+            "units": "H/s"
+        },
+        {
+            "Hash-Mode": 30000,
+            "name": "Python Werkzeug MD5 (HMAC-MD5 (key = $salt))",
+            "speed": 7171.4,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 30120,
+            "name": "Python Werkzeug SHA256 (HMAC-SHA256 (key = $salt))",
+            "speed": 1273.2,
+            "units": "MH/s"
+        },
+        {
+            "Hash-Mode": 99999,
+            "name": "Plaintext",
+            "speed": 32123.3,
+            "units": "MH/s"
+        }
+    ]
+}
